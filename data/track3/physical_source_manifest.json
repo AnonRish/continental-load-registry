@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "title": "Track 3 physical-source and retained-artifact provenance manifest",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "scope": "Public physical-evidence acquisition for the 93-site Epoch AI reference universe",
   "hash_policy": {
     "raw_source_sha256": "Only populated when raw source bytes are actually retained by the repository. Satellite rasters are intentionally not committed, so a raw-raster SHA-256 is not claimed.",
@@ -71,16 +71,16 @@
     {
       "path": "data/track3/remote_sensing_observations.json",
       "role": "Canonical derived scene ledger",
-      "sha256": "8372f7b1faa33cccb2cab8c1a369b3a34ec3eabd51a77efe9b264c8e590e53f7",
-      "bytes": 6894802,
-      "record_count": 4108
+      "sha256": "6a3a57a55511884d18e42e3889c4b11ee2e0751b2e6106bd80e7d939424e2338",
+      "bytes": 7582962,
+      "record_count": 4524
     },
     {
       "path": "data/track3/remote_sensing_observations.csv",
       "role": "Flattened derived scene ledger",
-      "sha256": "9cad634d7e1370a284518f5e6f4eadedf8d31a5e2c6bd9becec2952258c236f1",
-      "bytes": 4991273,
-      "record_count": 4108
+      "sha256": "a56c9b37f203fba3a8fc465d93d00ab45ef8d7b03a6c8d72c09d22ec7526114a",
+      "bytes": 5485589,
+      "record_count": 4524
     },
     {
       "path": "data/track3/building_footprints_index.json",
@@ -94,14 +94,14 @@
     {
       "path": "data/physical_verification_layer.json",
       "role": "Aggregate physical-verification state layer",
-      "sha256": "c5d2ea8c157a9208c1da9013558b97c51625f1f2e0b5151cb36d2727a7c59876",
-      "bytes": 339378,
+      "sha256": "485161f99c3eb05a16732b4424f509852e9ecac0bb6f9cb8f51da4c412b3d561",
+      "bytes": 339412,
       "site_record_count": 93
     },
     {
       "path": "data/track3/physical_site_coordinates.json",
       "role": "Geocoding/coordinate provenance cache",
-      "sha256": "68c450f10e2ee92322a52140750f451eceab435f40adf36c0f12c53570d70f5a",
+      "sha256": "100476be25c56520d94091186ac105f8f062622bb1cf425eaa722738f0a9f856",
       "bytes": 62916,
       "record_count": 93
     }
@@ -110,10 +110,10 @@
     "epoch_site_target_count": 93,
     "epoch_site_geocoded_count": 92,
     "epoch_site_unresolved_coordinate_count": 1,
-    "remote_sensing_derived_observation_count": 4108,
+    "remote_sensing_derived_observation_count": 4524,
     "building_footprint_polygon_site_count": 92,
     "building_footprint_geojson_file_count": 92
   },
   "semantics": "A source scene, building footprint, thermal anomaly, SAR metric, NDVI metric, or geocoded coordinate is an observation layer, not by itself proof of AI compute, ownership, tenancy, or covert activity. Missing source bytes or missing observations are not evidence of absence.",
-  "last_reconciled_on": "2026-11-22"
+  "last_reconciled_on": "2026-11-29"
 }
