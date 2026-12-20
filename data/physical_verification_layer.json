@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-20",
   "title": "Track 3 physical verification layer",
   "objective": "Independently verify large computational facilities using physical observations, remote sensing, infrastructure records and construction/power chronology without treating any missing layer as evidence of absence.",
   "checklist": [
@@ -8,7 +8,7 @@
       "id": "OPTICAL",
       "item": "Satellite optical imagery",
       "status": "INGESTED_DERIVED",
-      "coverage": "2251 raw Sentinel-2 COG windows processed; scene provenance and compact metrics are stored, full rasters are not stored in Git.",
+      "coverage": "2430 raw Sentinel-2 COG windows processed; scene provenance and compact metrics are stored, full rasters are not stored in Git.",
       "primary_sources": [
         "sentinel-2-optical",
         "landsat-oli-optical"
@@ -18,7 +18,7 @@
       "id": "TIR",
       "item": "TIR thermal imagery",
       "status": "INGESTED_DERIVED",
-      "coverage": "1452 Landsat ST scene observations processed with local-background thermal metrics.",
+      "coverage": "1491 Landsat ST scene observations processed with local-background thermal metrics.",
       "primary_sources": [
         "landsat-tirs-thermal"
       ]
@@ -27,7 +27,7 @@
       "id": "SAR",
       "item": "SAR imagery",
       "status": "INGESTED_DERIVED",
-      "coverage": "1621 Sentinel-1 GRD scene observations processed with VV/VH backscatter and temporal deltas.",
+      "coverage": "1753 Sentinel-1 GRD scene observations processed with VV/VH backscatter and temporal deltas.",
       "primary_sources": [
         "sentinel-1-sar"
       ]
@@ -112,9 +112,9 @@
     "optical_sites": 93,
     "tir_sites": 93,
     "sar_sites": 93,
-    "raw_optical_scenes_ingested": 2251,
-    "raw_tir_numeric_observations": 1452,
-    "raw_sar_numeric_observations": 1621,
+    "raw_optical_scenes_ingested": 2430,
+    "raw_tir_numeric_observations": 1491,
+    "raw_sar_numeric_observations": 1753,
     "construction_timeline_sites": 93,
     "construction_to_power_sites": 93,
     "building_footprint_raw_change_detection_sites": 92,
@@ -132,12 +132,12 @@
     "transformer_target_site_count": 93,
     "building_footprint_polygon_site_count": 92,
     "building_footprint_polygon_count": 185224,
-    "derived_observation_count": 5324,
+    "derived_observation_count": 5674,
     "derived_observation_sites": 92,
     "derived_observation_ledger": "data/track3/remote_sensing_observations.json",
     "derived_observation_semantics": "Derived-observation count is read from the retained remote-sensing observation ledger. It is distinct from raw scene/window counts above and does not imply AI compute.",
-    "reconciled_on": "2026-12-13",
-    "derived_observations": 5324
+    "reconciled_on": "2026-12-20",
+    "derived_observations": 5674
   },
   "source_catalog": [
     {
@@ -262,8 +262,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -282,8 +282,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -356,8 +356,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -376,8 +376,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 12,
+        "scene_count": 12,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -450,8 +450,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -470,8 +470,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 19,
-        "scene_count": 19,
+        "numeric_observation_count": 21,
+        "scene_count": 21,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -544,8 +544,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -564,8 +564,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -638,8 +638,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -658,8 +658,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -732,8 +732,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -752,8 +752,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -826,8 +826,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -920,8 +920,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -930,8 +930,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 15,
-        "scene_count": 15,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -1014,8 +1014,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1034,8 +1034,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1108,8 +1108,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1128,8 +1128,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1202,8 +1202,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 28,
-        "scene_count": 28,
+        "site_scene_count": 30,
+        "scene_count": 30,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1222,8 +1222,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1296,8 +1296,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1306,8 +1306,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 15,
-        "scene_count": 15,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -1390,8 +1390,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1410,8 +1410,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1484,8 +1484,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1504,8 +1504,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1578,8 +1578,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1672,8 +1672,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1766,8 +1766,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1786,8 +1786,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1860,8 +1860,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 23,
-        "scene_count": 23,
+        "site_scene_count": 25,
+        "scene_count": 25,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1880,8 +1880,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 10,
-        "scene_count": 10,
+        "numeric_observation_count": 11,
+        "scene_count": 11,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -1954,8 +1954,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -1964,8 +1964,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 15,
-        "scene_count": 15,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -2048,8 +2048,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2068,8 +2068,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 26,
-        "scene_count": 26,
+        "numeric_observation_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2142,8 +2142,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2162,8 +2162,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2236,8 +2236,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2256,8 +2256,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 17,
-        "scene_count": 17,
+        "numeric_observation_count": 19,
+        "scene_count": 19,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2330,8 +2330,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2350,8 +2350,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2424,8 +2424,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2444,8 +2444,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 12,
+        "scene_count": 12,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2518,8 +2518,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2538,8 +2538,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2612,8 +2612,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2706,8 +2706,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2726,8 +2726,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -2800,8 +2800,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2894,8 +2894,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -2904,8 +2904,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 14,
-        "scene_count": 14,
+        "numeric_observation_count": 16,
+        "scene_count": 16,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -2988,8 +2988,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3008,8 +3008,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 28,
-        "scene_count": 28,
+        "numeric_observation_count": 30,
+        "scene_count": 30,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3082,8 +3082,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 27,
-        "scene_count": 27,
+        "site_scene_count": 29,
+        "scene_count": 29,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3102,8 +3102,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3176,8 +3176,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3186,8 +3186,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -3196,8 +3196,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3270,8 +3270,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3290,8 +3290,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 10,
-        "scene_count": 10,
+        "numeric_observation_count": 11,
+        "scene_count": 11,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3364,8 +3364,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3458,8 +3458,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3552,8 +3552,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3572,8 +3572,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3646,8 +3646,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3656,8 +3656,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 12,
-        "scene_count": 12,
+        "numeric_observation_count": 14,
+        "scene_count": 14,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -3666,8 +3666,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3740,8 +3740,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3834,8 +3834,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3854,8 +3854,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -3928,8 +3928,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -3948,8 +3948,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4022,8 +4022,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4042,8 +4042,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4116,8 +4116,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4136,8 +4136,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 26,
-        "scene_count": 26,
+        "numeric_observation_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4210,8 +4210,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4230,8 +4230,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4304,8 +4304,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4314,8 +4314,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 15,
-        "scene_count": 15,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -4398,8 +4398,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4492,8 +4492,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4512,8 +4512,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 12,
+        "scene_count": 12,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4586,8 +4586,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4606,8 +4606,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 20,
-        "scene_count": 20,
+        "numeric_observation_count": 22,
+        "scene_count": 22,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4680,8 +4680,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4690,8 +4690,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -4700,8 +4700,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4774,8 +4774,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4794,8 +4794,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 20,
-        "scene_count": 20,
+        "numeric_observation_count": 22,
+        "scene_count": 22,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4868,8 +4868,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4888,8 +4888,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 12,
+        "scene_count": 12,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -4962,8 +4962,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -4972,8 +4972,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 23,
-        "scene_count": 23,
+        "numeric_observation_count": 25,
+        "scene_count": 25,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -4982,8 +4982,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 12,
-        "scene_count": 12,
+        "numeric_observation_count": 14,
+        "scene_count": 14,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -5056,8 +5056,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 25,
+        "scene_count": 25,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5150,8 +5150,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5160,8 +5160,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 15,
-        "scene_count": 15,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -5170,8 +5170,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -5244,8 +5244,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5264,8 +5264,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -5338,8 +5338,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5358,8 +5358,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 21,
-        "scene_count": 21,
+        "numeric_observation_count": 23,
+        "scene_count": 23,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -5432,8 +5432,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5526,8 +5526,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5536,8 +5536,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 14,
-        "scene_count": 14,
+        "numeric_observation_count": 16,
+        "scene_count": 16,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -5546,8 +5546,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 9,
-        "scene_count": 9,
+        "numeric_observation_count": 11,
+        "scene_count": 11,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -5620,8 +5620,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5714,8 +5714,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5734,8 +5734,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -5808,8 +5808,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5818,8 +5818,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 15,
-        "scene_count": 15,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -5902,8 +5902,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -5996,8 +5996,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6016,8 +6016,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 10,
-        "scene_count": 10,
+        "numeric_observation_count": 11,
+        "scene_count": 11,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6090,8 +6090,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 23,
-        "scene_count": 23,
+        "site_scene_count": 25,
+        "scene_count": 25,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6110,8 +6110,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6184,8 +6184,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6204,8 +6204,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 25,
-        "scene_count": 25,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6278,8 +6278,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6288,8 +6288,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 17,
-        "scene_count": 17,
+        "numeric_observation_count": 19,
+        "scene_count": 19,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -6298,8 +6298,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 12,
+        "scene_count": 12,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6372,8 +6372,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6392,8 +6392,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 26,
-        "scene_count": 26,
+        "numeric_observation_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6466,8 +6466,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6486,8 +6486,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 10,
-        "scene_count": 10,
+        "numeric_observation_count": 11,
+        "scene_count": 11,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6560,8 +6560,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6580,8 +6580,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6654,8 +6654,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6674,8 +6674,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6748,8 +6748,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6768,8 +6768,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6842,8 +6842,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6852,8 +6852,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 13,
-        "scene_count": 13,
+        "numeric_observation_count": 15,
+        "scene_count": 15,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -6862,8 +6862,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -6936,8 +6936,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -6956,8 +6956,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 12,
+        "scene_count": 12,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7050,8 +7050,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 21,
-        "scene_count": 21,
+        "numeric_observation_count": 22,
+        "scene_count": 22,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7124,8 +7124,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7134,8 +7134,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -7144,8 +7144,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7218,8 +7218,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7238,8 +7238,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7312,8 +7312,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7332,8 +7332,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 11,
-        "scene_count": 11,
+        "numeric_observation_count": 13,
+        "scene_count": 13,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7406,8 +7406,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7426,8 +7426,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7500,8 +7500,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7520,8 +7520,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 30,
-        "scene_count": 30,
+        "numeric_observation_count": 32,
+        "scene_count": 32,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7594,8 +7594,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7688,8 +7688,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7708,8 +7708,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7782,8 +7782,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7792,8 +7792,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 18,
-        "scene_count": 18,
+        "numeric_observation_count": 20,
+        "scene_count": 20,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -7802,8 +7802,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 21,
-        "scene_count": 21,
+        "numeric_observation_count": 23,
+        "scene_count": 23,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7876,8 +7876,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7886,8 +7886,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 14,
-        "scene_count": 14,
+        "numeric_observation_count": 16,
+        "scene_count": 16,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -7896,8 +7896,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -7970,8 +7970,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -7990,8 +7990,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 20,
-        "scene_count": 20,
+        "numeric_observation_count": 22,
+        "scene_count": 22,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8084,8 +8084,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 27,
-        "scene_count": 27,
+        "numeric_observation_count": 29,
+        "scene_count": 29,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8158,8 +8158,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8168,8 +8168,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 17,
+        "scene_count": 17,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -8178,8 +8178,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 20,
-        "scene_count": 20,
+        "numeric_observation_count": 22,
+        "scene_count": 22,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8252,8 +8252,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8262,8 +8262,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 14,
-        "scene_count": 14,
+        "numeric_observation_count": 16,
+        "scene_count": 16,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -8272,8 +8272,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8346,8 +8346,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8366,8 +8366,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8440,8 +8440,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8460,8 +8460,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8534,8 +8534,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 25,
-        "scene_count": 25,
+        "site_scene_count": 27,
+        "scene_count": 27,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8554,8 +8554,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 22,
-        "scene_count": 22,
+        "numeric_observation_count": 24,
+        "scene_count": 24,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8721,8 +8721,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8741,8 +8741,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 20,
-        "scene_count": 20,
+        "numeric_observation_count": 22,
+        "scene_count": 22,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8815,8 +8815,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 24,
-        "scene_count": 24,
+        "site_scene_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8835,8 +8835,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 16,
-        "scene_count": 16,
+        "numeric_observation_count": 18,
+        "scene_count": 18,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
@@ -8909,8 +8909,8 @@
           "sentinel-2-optical",
           "landsat-oli-optical"
         ],
-        "site_scene_count": 26,
-        "scene_count": 26,
+        "site_scene_count": 28,
+        "scene_count": 28,
         "source": "Copernicus Sentinel-2 L2A via public STAC",
         "analysis": "Raw COG windows processed into NDVI/non-vegetated proxy metrics; full rasters are not stored in Git."
       },
@@ -8919,8 +8919,8 @@
         "source_ids": [
           "landsat-tirs-thermal"
         ],
-        "numeric_observation_count": 12,
-        "scene_count": 12,
+        "numeric_observation_count": 14,
+        "scene_count": 14,
         "source": "USGS Landsat Collection 2 Level-2 ST via public STAC",
         "analysis": "Raw COG windows processed into surface-temperature and local-background deltas."
       },
@@ -8929,8 +8929,8 @@
         "source_ids": [
           "sentinel-1-sar"
         ],
-        "numeric_observation_count": 24,
-        "scene_count": 24,
+        "numeric_observation_count": 26,
+        "scene_count": 26,
         "source": "Copernicus Sentinel-1 GRD via public STAC",
         "analysis": "Raw COG VV/VH windows processed into backscatter dB and temporal deltas."
       },
