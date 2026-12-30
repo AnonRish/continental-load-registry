@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-11-18T15:51:22.208039+00:00",
-  "today_utc": "2026-11-18",
+  "generated_on": "2026-12-30T14:34:02.026010+00:00",
+  "today_utc": "2026-12-30",
   "title": "Track 3 time-series verification layer",
   "semantics": "This artifact separates observed source records, derived event-to-event changes, future/predicted records, aggregate historical queue material, and research gaps. Missing time-series evidence is not interpreted as absence.",
   "summary": {
     "epoch_site_count": 93,
-    "timeline_source_row_count": 552,
+    "timeline_source_row_count": 568,
     "timeline_rows_unmatched_to_epoch_site": 0,
     "sites_with_observed_timeline": 93,
-    "observed_timeline_event_count": 461,
+    "observed_timeline_event_count": 477,
     "future_or_predicted_timeline_event_count": 91,
     "sites_with_multiple_observed_points": 93,
     "site_level_annual_power_snapshot_count": 6,
@@ -27,7 +27,7 @@
       "id": "MONTHLY_QUARTERLY_MW_CHANGES",
       "item": "Monthly/quarterly MW changes",
       "status": "DERIVED_IRREGULAR_EVENT_SERIES",
-      "coverage": "461 observed Epoch timeline events are retained with event-to-event MW deltas; quarterly aggregation is available, but the source is irregular dated observations rather than a uniform monthly meter series."
+      "coverage": "477 observed Epoch timeline events are retained with event-to-event MW deltas; quarterly aggregation is available, but the source is irregular dated observations rather than a uniform monthly meter series."
     },
     {
       "id": "QUEUE_TO_OPERATION_TIMELINE",
@@ -137,10 +137,10 @@
     },
     {
       "quarter": "2024-Q3",
-      "it_power_delta_mw": 393.0,
-      "total_power_delta_mw": 489.0,
-      "building_delta": 5.0,
-      "site_change_event_count": 7
+      "it_power_delta_mw": 446.0,
+      "total_power_delta_mw": 552.0,
+      "building_delta": 6.0,
+      "site_change_event_count": 8
     },
     {
       "quarter": "2024-Q4",
@@ -165,23 +165,23 @@
     },
     {
       "quarter": "2025-Q3",
-      "it_power_delta_mw": 681.0,
-      "total_power_delta_mw": 898.0,
-      "building_delta": 12.0,
+      "it_power_delta_mw": 911.0,
+      "total_power_delta_mw": 1197.0,
+      "building_delta": 17.0,
       "site_change_event_count": 32
     },
     {
       "quarter": "2025-Q4",
       "it_power_delta_mw": 2102.0,
-      "total_power_delta_mw": 2718.0,
+      "total_power_delta_mw": 2717.0,
       "building_delta": 28.0,
       "site_change_event_count": 52
     },
     {
       "quarter": "2026-Q1",
-      "it_power_delta_mw": 1538.198,
-      "total_power_delta_mw": 1968.477,
-      "building_delta": 34.0,
+      "it_power_delta_mw": 1484.198,
+      "total_power_delta_mw": 1899.477,
+      "building_delta": 33.0,
       "site_change_event_count": 66
     },
     {
@@ -193,17 +193,17 @@
     },
     {
       "quarter": "2026-Q3",
-      "it_power_delta_mw": 1866.322,
-      "total_power_delta_mw": 2417.71,
-      "building_delta": 25.0,
-      "site_change_event_count": 40
+      "it_power_delta_mw": 2038.322,
+      "total_power_delta_mw": 2650.71,
+      "building_delta": 26.0,
+      "site_change_event_count": 45
     },
     {
       "quarter": "2026-Q4",
-      "it_power_delta_mw": 965.222,
-      "total_power_delta_mw": 1266.91,
-      "building_delta": 14.0,
-      "site_change_event_count": 9
+      "it_power_delta_mw": 1943.722,
+      "total_power_delta_mw": 2561.01,
+      "building_delta": 25.0,
+      "site_change_event_count": 19
     }
   ],
   "annual_electricity_consumption_snapshots": [
@@ -684,10 +684,10 @@
       "site_name": "Colossus 2",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 6,
-      "future_or_predicted_event_count": 1,
+      "observed_event_count": 10,
+      "future_or_predicted_event_count": 2,
       "first_observed_date": "2025-02-28",
-      "last_observed_date": "2026-06-15",
+      "last_observed_date": "2026-10-28",
       "observed_events": [
         {
           "date": "2025-02-28",
@@ -708,7 +708,7 @@
         {
           "date": "2025-09-08",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Battery facility connected to the building. 121 air-cooled chillers installed, which could support 200 MW. In the Duke faciltiy in nearby Mississippi, several natural gas turbines are in place but not fully connected up.",
+          "construction_status": "Battery facility connected to the building. 121 air-cooled chillers installed, which could support 200 MW. In the Duke facility in nearby Mississippi, several natural gas turbines are in place but not fully connected up.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -772,7 +772,7 @@
         {
           "date": "2026-06-15",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "The site is estimated to have at least ~830 MW of GPU server power, with at least \"at least 220,000 additional GB300 processors and over 400 additional megawatts of compute power\", corresponding to the \"next phase of expansion\" found in the following [company S-1 filing, page 76](https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm). This estimate is backed up by our cooling and turbine based power production calculations. The cooling calculations suggest there is enough infrastructure to support ~850MW of IT Power. Similarly the energy production calculations support ~900MW of available IT Power. This gives us confidence that the proposed expansion was achieved in time. The roof for building 3 is halfway complete. ",
+          "construction_status": "The roof for Building 3 is halfway complete. Building 2 has a 6x24 fan array completed and it added many portable chillers similar to those found at Building 1 to its periphery. The site is estimated to have at least ~830 MW of GPU server power, with \"at least 220,000 additional GB300 processors and over 400 additional megawatts of compute power\", corresponding to the \"next phase of expansion\" found in the [company S-1 filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm). This estimate is backed up by our cooling and turbine based power production calculations. The cooling calculations suggest there is enough infrastructure to support ~850MW of IT Power. Similarly the energy production calculations support ~900MW of available IT Power. This gives us confidence that the proposed expansion was achieved in time. ",
           "buildings_operational": 2.0,
           "it_power_mw": 946.0,
           "total_power_mw": 1276.0,
@@ -784,18 +784,92 @@
             "delta_total_power_mw": 615.0,
             "delta_buildings_operational": 1.0
           }
+        },
+        {
+          "date": "2026-08-20",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "The Tennessee Valley Authority (TVA) board approved a [new service agreement](https://drive.google.com/file/d/1osWo3GgsS-pnC1oNvAzSLKYOZC0BNZig/view?usp=sharing) making more than 100 MW of firm power available to Building 1 (Macrohard) and Building 3 (Minihard)  SpaceXSI said it will build its own transmission lines and transformers. The power estimate is unchanged until the connection is energized.",
+          "buildings_operational": 2.0,
+          "it_power_mw": 946.0,
+          "total_power_mw": 1276.0,
+          "h100_equivalents": 1111672.5618999496,
+          "performance_8bit_ops": 2.2e+21,
+          "change_from_previous_observed_event": {
+            "date": "2026-08-20",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
+        },
+        {
+          "date": "2026-09-16",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Building 3 is partially operational, based on a completed 6x24 fan array on its north side, this array is similar to those found at the other buildings. We assume operability of the array based on colored motion artifacts. The footprint of Building 3 was also expanded northward and southward. South of the building the foundation for another 6x24 sized array is being constructed. Building 1's array of large fans is complete with a final fan count of 66. The battery bank next to the Building 1 is also complete. The foundations for another 6x24 fan array is seen west of the completed one immediately north of Building 2. All trailer coolers for both Building 1 and 2 are still in place. A new construction known as Gun Range, we have labeled Building 4, is underway at 8325 Tulane Road. This looks like it will consist of an H shaped building, a foundation is also already visible for at least one cooling array that matches the style and dimensions of the 6x24 fan arrays seen at Buildings 1, 2 and 3. ",
+          "buildings_operational": 3.0,
+          "it_power_mw": 1119.0,
+          "total_power_mw": 1510.0,
+          "h100_equivalents": 1323900.960080849,
+          "performance_8bit_ops": 2.62e+21,
+          "change_from_previous_observed_event": {
+            "date": "2026-09-16",
+            "delta_it_power_mw": 173.0,
+            "delta_total_power_mw": 234.0,
+            "delta_buildings_operational": 1.0
+          }
+        },
+        {
+          "date": "2026-10-06",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Construction of the Spam data center begins at the former Hormel building at the center of the site, we label it Building 5. Sentinel-2 imagery shows land clearing occuring in the periphery of the building, presumably preparing for the installation of backup power and cooling. ",
+          "buildings_operational": 3.0,
+          "it_power_mw": 1119.0,
+          "total_power_mw": 1510.0,
+          "h100_equivalents": 1323900.960080849,
+          "performance_8bit_ops": 2.62e+21,
+          "change_from_previous_observed_event": {
+            "date": "2026-10-06",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
+        },
+        {
+          "date": "2026-10-28",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Building 3's second 6x24 array, south of the building, is complete, increasing its operational capacity. Building 1's mobile chillers have dropped from 224 to 138, lowering its cooling-based estimate. Building 2's second 6x24 fan array, west of the first, is complete, and its mobile chiller count was slightly reduced from 153 to 148. Building 4 has one completed 6x24 array and a second under construction, with battery storage being built south of it. Building 5 has two 6x24 arrays under construction north of the building, with battery storage being built on its east and west sides. We count only Buildings 1-3 as operational. At the Stanton Road power plant, nine Solar Titan 350 and 17 ProEnergy 6000 permanent turbines are now installed and four temporary units seem to have been removed.",
+          "buildings_operational": 3.0,
+          "it_power_mw": 1246.0,
+          "total_power_mw": 1680.0,
+          "h100_equivalents": 1475492.6730672056,
+          "performance_8bit_ops": 2.92e+21,
+          "change_from_previous_observed_event": {
+            "date": "2026-10-28",
+            "delta_it_power_mw": 127.0,
+            "delta_total_power_mw": 170.0,
+            "delta_buildings_operational": 0.0
+          }
         }
       ],
       "future_or_predicted_events": [
         {
-          "date": "2027-02-25",
+          "date": "2027-02-05",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Building 3 is estimated to be completed. The site is predicted to have enough power infrastructure installed for a total of 1.5 GW of IT Power. Based on building plans we predict the addition of three more cooling arrays similar to the 6x24 dry coolers near Building 1 and 2. With the completion of current cooling structures and the addition of these arrays there will be ~540MW more cooling capacity for a full facility total of ~1390MW. If this cooling capacity is supplemented by mobile coolers, there would be enough cooling and power infrastructure to support 1.5 GW of IT power.",
-          "buildings_operational": 3.0,
-          "it_power_mw": 1531.0,
-          "total_power_mw": 2065.0,
-          "h100_equivalents": 1824153.6129358262,
-          "performance_8bit_ops": 3.61e+21
+          "construction_status": "Building 4 (\"Gun Range\") is projected to be fully operational. On October 31, Musk [said](https://x.com/elonmusk/status/2116587474021691629) that \"Gun Range is tracking to be operational by end of November\", with about 220,000 GB300s. Given the pace so far, with one of Gun Range's two 6x24 arrays complete on October 28, we instead expect Gun Range (Building 4) to be operational by early February 2027, with both arrays finished. Our cooling estimate for the finished building supports about 128,000 GB300s, below Musk's figure, which might suggest more cooling is to come. We also expect the permanent power plant permitted by [MDEQ PSD permit](https://opc.deq.state.ms.us/get_doc.aspx?dt=finalp&id=1834338) to be fully installed at the Stanton Road site in Southaven by this date.",
+          "buildings_operational": 4.0,
+          "it_power_mw": 1511.0,
+          "total_power_mw": 2037.0,
+          "h100_equivalents": 1798888.3274381,
+          "performance_8bit_ops": 3.56e+21
+        },
+        {
+          "date": "2027-03-05",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Buidling 5 (\"Spam\") is projected to be fully operational. From the same post by Musk on [October 31](https://x.com/elonmusk/status/2116587474021691629) we get a suggestion that Spam would be operational in December 2026, with about 200,000 GB300s configured for inference. Given the pace so far, with both of Spam's 6x24 arrays still under construction on October 28, we instead expect Spam (Building 5) to be operational by early March 2027. Our cooling estimate for the finished building supports about 128,000 GB300s, again below Musk's figure suggesting more cooling to be revealed.",
+          "buildings_operational": 5.0,
+          "it_power_mw": 1776.0,
+          "total_power_mw": 2395.0,
+          "h100_equivalents": 2122283.9818089944,
+          "performance_8bit_ops": 4.2e+21
         }
       ],
       "source": {
@@ -1112,11 +1186,27 @@
       "site_name": "Google Pryor (North)",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 5,
+      "observed_event_count": 6,
       "future_or_predicted_event_count": 0,
-      "first_observed_date": "2024-07-19",
+      "first_observed_date": "2019-08-01",
       "last_observed_date": "2026-09-06",
       "observed_events": [
+        {
+          "date": "2019-08-01",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Land clearing begins for Building 1.",
+          "buildings_operational": 0.0,
+          "it_power_mw": 0.0,
+          "total_power_mw": 0.0,
+          "h100_equivalents": 0.0,
+          "performance_8bit_ops": 0.0,
+          "change_from_previous_observed_event": {
+            "date": "2019-08-01",
+            "delta_it_power_mw": null,
+            "delta_total_power_mw": null,
+            "delta_buildings_operational": null
+          }
+        },
         {
           "date": "2024-07-19",
           "temporal_status": "OBSERVED_OR_REPORTED",
@@ -1128,9 +1218,9 @@
           "performance_8bit_ops": 5.22e+19,
           "change_from_previous_observed_event": {
             "date": "2024-07-19",
-            "delta_it_power_mw": null,
-            "delta_total_power_mw": null,
-            "delta_buildings_operational": null
+            "delta_it_power_mw": 53.0,
+            "delta_total_power_mw": 63.0,
+            "delta_buildings_operational": 1.0
           }
         },
         {
@@ -1308,15 +1398,15 @@
       "site_name": "Meta Prometheus",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 8,
-      "future_or_predicted_event_count": 5,
+      "observed_event_count": 10,
+      "future_or_predicted_event_count": 7,
       "first_observed_date": "2022-04-14",
-      "last_observed_date": "2026-08-31",
+      "last_observed_date": "2026-11-30",
       "observed_events": [
         {
           "date": "2022-04-14",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Land clearing begins for Building 1-2",
+          "construction_status": "Land clearing begins for Buildings 1-2",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -1346,34 +1436,50 @@
           }
         },
         {
+          "date": "2025-07-01",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Approximate date. Buildings 28-30, three H-shaped buildings which were [reworked for frontier training](https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster), are operational. A Meta tent next to them (Building 31) is also operating. Air-cooled units are almost complete for Building 2 - missing one unit. Building 5 is still missing a few chillers on the roof. Roof and chillers look complete on Building 4 and Building 6.",
+          "buildings_operational": 4.0,
+          "it_power_mw": 176.0,
+          "total_power_mw": 228.0,
+          "h100_equivalents": 212326.34663971703,
+          "performance_8bit_ops": 4.2019384e+20,
+          "change_from_previous_observed_event": {
+            "date": "2025-07-01",
+            "delta_it_power_mw": 176.0,
+            "delta_total_power_mw": 228.0,
+            "delta_buildings_operational": 4.0
+          }
+        },
+        {
           "date": "2025-09-20",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Building 4 operational. Based on our default estimate of roof-to-operational time.",
-          "buildings_operational": 0.0,
-          "it_power_mw": 0.0,
-          "total_power_mw": 0.0,
-          "h100_equivalents": 0.0,
-          "performance_8bit_ops": 0.0,
+          "construction_status": "Building 4 (QTS) operational. Based on our default estimate of roof-to-operational time.",
+          "buildings_operational": 5.0,
+          "it_power_mw": 230.0,
+          "total_power_mw": 299.0,
+          "h100_equivalents": 273874.86104092974,
+          "performance_8bit_ops": 5.4199835e+20,
           "change_from_previous_observed_event": {
             "date": "2025-09-20",
-            "delta_it_power_mw": 0.0,
-            "delta_total_power_mw": 0.0,
-            "delta_buildings_operational": 0.0
+            "delta_it_power_mw": 54.0,
+            "delta_total_power_mw": 71.0,
+            "delta_buildings_operational": 1.0
           }
         },
         {
           "date": "2025-10-14",
           "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Building 1 is operational, based on there being minimal construction work and cars in the main carpark. Building 2 still has some construction work around the building. Building 18 roof is complete. The on-site power at Socrates South and Socrates North has some outlines of gas turbines, to be installed later.",
-          "buildings_operational": 1.0,
-          "it_power_mw": 76.0,
-          "total_power_mw": 99.0,
-          "h100_equivalents": 86623.83527033855,
-          "performance_8bit_ops": 1.7142857e+20,
+          "buildings_operational": 6.0,
+          "it_power_mw": 306.0,
+          "total_power_mw": 397.0,
+          "h100_equivalents": 360498.6963112683,
+          "performance_8bit_ops": 7.1342692e+20,
           "change_from_previous_observed_event": {
             "date": "2025-10-14",
             "delta_it_power_mw": 76.0,
-            "delta_total_power_mw": 99.0,
+            "delta_total_power_mw": 98.0,
             "delta_buildings_operational": 1.0
           }
         },
@@ -1381,27 +1487,27 @@
           "date": "2026-01-18",
           "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Buildings 2-6 are operational, based on all equipment being in place, the paved ground, and minimal construction equipment by the buildings. Buildings 7-11 all have some kind of power or cooling equipment lining their right side which are not fully installed. Building 14 has chillers installed. Buildings 16-20 roofs are complete. The Socrates South power plant to the right of Buildings 7-11 has 7 gas turbines in place, judging by the exhaust stacks.",
-          "buildings_operational": 6.0,
-          "it_power_mw": 368.0,
-          "total_power_mw": 478.0,
-          "h100_equivalents": 419441.73319858516,
-          "performance_8bit_ops": 8.3007519e+20,
+          "buildings_operational": 10.0,
+          "it_power_mw": 544.0,
+          "total_power_mw": 707.0,
+          "h100_equivalents": 631768.0646791309,
+          "performance_8bit_ops": 1.250269e+21,
           "change_from_previous_observed_event": {
             "date": "2026-01-18",
-            "delta_it_power_mw": 292.0,
-            "delta_total_power_mw": 379.0,
-            "delta_buildings_operational": 5.0
+            "delta_it_power_mw": 238.0,
+            "delta_total_power_mw": 310.0,
+            "delta_buildings_operational": 4.0
           }
         },
         {
           "date": "2026-03-12",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "The Socrates South power plant to the right of Buildings 7-12 now has 10 natural gas turbines in place, judging by the number of exhaust stacks. Battery backup has been installed nearby. To the north, a new section of tent buildings has begun east of Buildings 16-20.",
-          "buildings_operational": 6.0,
-          "it_power_mw": 368.0,
-          "total_power_mw": 478.0,
-          "h100_equivalents": 419441.73319858516,
-          "performance_8bit_ops": 8.3007519e+20,
+          "construction_status": "The Socrates South power plant to the right of Buildings 7-12 now has 10 natural gas turbines in place, judging by the number of exhaust stacks. Battery backup has been installed nearby. To the north, a new section of tent buildings has begun east of Buildings 16-20. From March 2026, AEP Ohio supplies Meta with up to 250 MW from the Green Chapel substation built for Intel, under a [temporary arrangement running to Dec 2028](https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-1096-EL-AEC). We don't count this as new capacity; we assume it will initially power the north-eastern tents (Buildings 22-27), until the Socrates the Younger plant, which matches it at 250 MW, is operational.",
+          "buildings_operational": 10.0,
+          "it_power_mw": 544.0,
+          "total_power_mw": 707.0,
+          "h100_equivalents": 631768.0646791309,
+          "performance_8bit_ops": 1.250269e+21,
           "change_from_previous_observed_event": {
             "date": "2026-03-12",
             "delta_it_power_mw": 0.0,
@@ -1412,12 +1518,12 @@
         {
           "date": "2026-05-18",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Building 7-11 (Meta tents) look structurally complete but not operational, given there is still construction activity, including at the adjacent Socrates South power plant. Northern tents (Buildings 16-27) are all roofed except for 21 and 27.",
-          "buildings_operational": 6.0,
-          "it_power_mw": 368.0,
-          "total_power_mw": 478.0,
-          "h100_equivalents": 419441.73319858516,
-          "performance_8bit_ops": 8.3007519e+20,
+          "construction_status": "Buildings 7-11 (Meta tents) look structurally complete but not operational, given there is still construction activity, including at the adjacent Socrates South power plant. Northern tents (Buildings 16-21 in the north-west, 22-27 in the north-east) are all roofed except for 21 and 27.",
+          "buildings_operational": 10.0,
+          "it_power_mw": 544.0,
+          "total_power_mw": 707.0,
+          "h100_equivalents": 631768.0646791309,
+          "performance_8bit_ops": 1.250269e+21,
           "change_from_previous_observed_event": {
             "date": "2026-05-18",
             "delta_it_power_mw": 0.0,
@@ -1428,70 +1534,106 @@
         {
           "date": "2026-08-31",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Buildings 7-10 (tents) are operational, based on infrared drone video from RAAD (raad.com) captured on this date. The video suggests that 138.8 MW of nameplate turbine capacity is operating at the Socrates South power plant (about 69% of the 200 MW nameplate capacity), and Buildings 7-10 roof vents are bright on infrared while Buildings 11-12 vents are not. That's 4/6 buildings operating, implying about 67% of capacity, which is consistent with 69% of the power plant operating. In the north, Buildings 16-27 (tents) look to be in a completed state. Each northern set of 6 tents still awaits to be connected to one of the corresponding power plants to become operational. Drone video from August 19th shows no turbines operating at Socrates North, though there are 3 small diesel generators operating. Building 13 (Vantage) is still under construction, we estimate another 3 months before operability.",
-          "buildings_operational": 10.0,
-          "it_power_mw": 471.0,
-          "total_power_mw": 612.0,
-          "h100_equivalents": 536343.0015159171,
-          "performance_8bit_ops": 1.0614228e+21,
+          "construction_status": "Buildings 7-10 (Meta tents) are operational, based on infrared drone video from [RAAD](https://raad.com) captured on this date. [SEC filings](https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm) made by Williams, the company that owns the power plants, confirm Socrates South was placed in service in late July 2026. The video suggests that ~139 MW of nameplate turbine capacity is operating at the Socrates South power plant (about 69% of the plant's 200 MW rating), and Buildings 7-10 roof vents are bright on infrared while Buildings 11-12 vents are not. That's 4/6 buildings operating, implying about 67% of capacity, which is consistent with 69% of the power plant operating. In the north, Buildings 16-27 (Meta tents) look to be in a completed state. Buildings 16-21 are waiting for the Socrates North plant to become operational; Buildings 22-27 have Green Chapel supply available but are not yet operational; they are projected to come online on the typical tent timeline. Drone video from August 19th shows no turbines operating at Socrates North. Building 13 (Vantage) is still under construction; we estimate another 3 months before operability.",
+          "buildings_operational": 14.0,
+          "it_power_mw": 646.0,
+          "total_power_mw": 840.0,
+          "h100_equivalents": 748669.3279434057,
+          "performance_8bit_ops": 1.4816166e+21,
           "change_from_previous_observed_event": {
             "date": "2026-08-31",
-            "delta_it_power_mw": 103.0,
-            "delta_total_power_mw": 134.0,
+            "delta_it_power_mw": 102.0,
+            "delta_total_power_mw": 133.0,
             "delta_buildings_operational": 4.0
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "We estimate Socrates South is fully operational, enabling Buildings 11-12. Socrates North is partially operational: thermal drone footage from [RAAD](https://raad.com) on 2026-12-01 shows 3 Solar Titan 130 and 1 Solar Titan 250 turbines running (~73 MW of nameplate capacity, about 36% of the plant's 200 MW rating), enough partial power for about 2 of the 6 tents in Buildings 16-21. Williams' [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm) expected Socrates North in service later in Q4 2026. We estimate EdgeConneX's Phase I (Building 32), a warehouse conversion, is operational on its off-grid [120 MW PowerConneX 1 gas plant](https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-0090-EL-BLN), based on the plant's first engine set being [scheduled for September 2026](https://www.edgeconnex.com/pcx-new-albany-energy-center/). We count its full 80 MW of IT capacity, although the plant is not scheduled to have all its engines running until February 2027.",
+          "buildings_operational": 19.0,
+          "it_power_mw": 833.0,
+          "total_power_mw": 1083.0,
+          "h100_equivalents": 962034.6134411319,
+          "performance_8bit_ops": 1.9038665e+21,
+          "change_from_previous_observed_event": {
+            "date": "2026-11-30",
+            "delta_it_power_mw": 187.0,
+            "delta_total_power_mw": 243.0,
+            "delta_buildings_operational": 5.0
           }
         }
       ],
       "future_or_predicted_events": [
         {
-          "date": "2026-11-30",
-          "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Socrates South and Socrates North gas power plants are fully operational, enabling the operability of Buildings 11-12 and 16-21. This completes the 2 sets of 6 tents associated with Socrates South and Socrates North. This is based [on](https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-0188-EL-BGN) [documents](https://dis.puc.state.oh.us/ViewImage.aspx?CMID=A1001001A25E29B42006E01696) [stating](https://www.williams.com/wp-content/uploads/sites/8/2025/03/Socrates-North-Fact-Sheet-Final-1.pdf) \"late Third or early Fourth Quarter of 2026\", \"late 2026\", \"November 2026\", \"third quarter of 2026\". The timeline also lines up with RAAD drone imagery from 09/08/26 seeing operating turbines at Socrates South and a full set of turbines installed but not yet operating at Socrates North.",
-          "buildings_operational": 18.0,
-          "it_power_mw": 676.0,
-          "total_power_mw": 878.0,
-          "h100_equivalents": 770145.528044467,
-          "performance_8bit_ops": 1.524118e+21
-        },
-        {
           "date": "2027-01-15",
           "temporal_status": "FUTURE_OR_PREDICTED",
           "construction_status": "Building 13 (Vantage) is operational, based on the pace of construction seen in earlier images.",
-          "buildings_operational": 19.0,
-          "it_power_mw": 740.0,
-          "total_power_mw": 962.0,
-          "h100_equivalents": 843091.9151086408,
-          "performance_8bit_ops": 1.6684789e+21
+          "buildings_operational": 20.0,
+          "it_power_mw": 897.0,
+          "total_power_mw": 1167.0,
+          "h100_equivalents": 1034981.0005053057,
+          "performance_8bit_ops": 2.0482274e+21
+        },
+        {
+          "date": "2027-02-28",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Socrates North is fully operational, enabling the remaining tents in Buildings 16-21. Projected about 3 months after the partial operation seen on 2026-12-01, similar to the ramp assumed for Socrates South.",
+          "buildings_operational": 24.0,
+          "it_power_mw": 995.0,
+          "total_power_mw": 1294.0,
+          "h100_equivalents": 1146601.263264275,
+          "performance_8bit_ops": 2.2691239e+21
         },
         {
           "date": "2027-04-15",
           "temporal_status": "FUTURE_OR_PREDICTED",
           "construction_status": "Building 14 (Vantage) is operational, based on it starting construction about 3 months after Building 13.",
-          "buildings_operational": 20.0,
-          "it_power_mw": 804.0,
-          "total_power_mw": 1045.0,
-          "h100_equivalents": 916038.3021728146,
-          "performance_8bit_ops": 1.8128398e+21
+          "buildings_operational": 25.0,
+          "it_power_mw": 1059.0,
+          "total_power_mw": 1377.0,
+          "h100_equivalents": 1337744.16371905,
+          "performance_8bit_ops": 2.6473957e+21
+        },
+        {
+          "date": "2027-05-06",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Buildings 22-27 (3rd set of 6 Meta tents, north-east) are operational. Projected using the typical 14 months timeline. ",
+          "buildings_operational": 31.0,
+          "it_power_mw": 1213.0,
+          "total_power_mw": 1577.0,
+          "h100_equivalents": 1797222.435573522,
+          "performance_8bit_ops": 3.5567032e+21
         },
         {
           "date": "2027-07-14",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Building 15 (Vantage) operational, based on it starting construction about 3 months after Building 14. ",
-          "buildings_operational": 21.0,
-          "it_power_mw": 868.0,
-          "total_power_mw": 1128.0,
-          "h100_equivalents": 988984.6892369884,
-          "performance_8bit_ops": 1.9572007e+21
+          "construction_status": "Building 15 (Vantage) is operational, based on it starting construction about 3 months after Building 14. ",
+          "buildings_operational": 32.0,
+          "it_power_mw": 1277.0,
+          "total_power_mw": 1660.0,
+          "h100_equivalents": 1988365.336028297,
+          "performance_8bit_ops": 3.934975e+21
+        },
+        {
+          "date": "2027-09-30",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "We estimate EdgeConneX Phase II (Buildings 33-34) is operational on the off-grid 216 MW PowerConneX II plant, based on its announced schedule. All its engines are due to be running by [June 2027](https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/), and Phase II is due to be substantially complete in Q3 2027. ",
+          "buildings_operational": 34.0,
+          "it_power_mw": 1421.0,
+          "total_power_mw": 1848.0,
+          "h100_equivalents": 2418436.988377969,
+          "performance_8bit_ops": 4.7860868e+21
         },
         {
           "date": "2028-07-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Buildings 22-27 (3rd set of 6 Meta tents) are operational. This is a conservative estimate to align with the operability of the [Socrates the Younger](https://drive.google.com/file/d/1Gqu84nBqkyrrwMQy6nSiPykpyQsgLoao/view?usp=sharing) power plant. The power plant is operational by Q3 of 2028 based on the [project schedule](https://drive.google.com/file/d/1QaUa8QxoeLfxm3Dz0y-i0ByrIxgrpEAO/view?usp=sharing). It is announced to produce a maximum of 250MW. ",
-          "buildings_operational": 27.0,
-          "it_power_mw": 1022.0,
-          "total_power_mw": 1328.0,
-          "h100_equivalents": 1164336.5841334006,
-          "performance_8bit_ops": 2.3042221e+21
+          "construction_status": "The [Socrates the Younger](https://drive.google.com/file/d/1Gqu84nBqkyrrwMQy6nSiPykpyQsgLoao/view?usp=sharing) power plant is operational by Q3 of 2028 based on the [project schedule](https://drive.google.com/file/d/1QaUa8QxoeLfxm3Dz0y-i0ByrIxgrpEAO/view?usp=sharing). It is permitted for 250 MW; Williams' [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm) lists 340 MW of gross capacity and expects it in service in the second half of 2028. We assume Buildings 22-27 may shift to it from the Green Chapel substation. No change in capacity. ",
+          "buildings_operational": 34.0,
+          "it_power_mw": 1421.0,
+          "total_power_mw": 1848.0,
+          "h100_equivalents": 2418436.988377969,
+          "performance_8bit_ops": 4.7860868e+21
         }
       ],
       "source": {
@@ -1813,10 +1955,10 @@
       "site_name": "Microsoft Fairwater Wisconsin",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 5,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 6,
+      "future_or_predicted_event_count": 3,
       "first_observed_date": "2023-07-14",
-      "last_observed_date": "2026-05-15",
+      "last_observed_date": "2026-10-23",
       "observed_events": [
         {
           "date": "2023-07-14",
@@ -1897,28 +2039,54 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
+        },
+        {
+          "date": "2026-10-23",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Building 2’s roof is complete and most of its cooling equipment is installed, with framing in place for the remaining fans. In Area 2, site preparation and foundation work continue, and the northern substation is further along than in May. Microsoft has since [reduced the plan](https://www.wpr.org/news/microsoft-fewer-data-centers-sprawling-mount-pleasant-campus) from nine to seven larger buildings.",
+          "buildings_operational": 1.0,
+          "it_power_mw": 369.0,
+          "total_power_mw": 442.0,
+          "h100_equivalents": 445679.63617988885,
+          "performance_8bit_ops": 8.82e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-10-23",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
         }
       ],
       "future_or_predicted_events": [
         {
-          "date": "2027-02-20",
+          "date": "2028-09-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Building 2 is operational. This is estimated based on (1) the delay between Building 1 and Building 2 starting land clearing, (2) in March 2025, a Microsoft spokesperson [said](https://www.wpr.org/news/microsoft-pauses-construction-on-parts-of-mount-pleasant-site-again) “fully on track” with the first phase , where “southern datacenter buildings complete, and preparation begins for operations” was [expected](https://local.microsoft.com/blog/mount-pleasant-datacenter-project-update/) by late 2026. Finally, while it's not 100% consistent with our estimates, MISO was [planning](https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf) 1480 MW of load for Microsoft in Mount Pleasant in 2026.",
+          "construction_status": "Building 2 is operational. This is estimated from Microsoft [announcing](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf) that this phase is scheduled to complete construction in mid-2028, plus an additional assumed 3 months between construction completion and operational status. The long wait is probably due to power supply: Building 2's roof and most of its cooling were done by October 2026, but the new gas plants approved to serve this load, at [Oak Creek](https://www.we-energies.com/company/oak-creek-combustion-turbine-project) (1,100 MW) and [Paris](https://www.we-energies.com/company/paris-generation-project) (128 MW), are only scheduled to come online in phases between 2027 and mid-2028.",
           "buildings_operational": 2.0,
           "it_power_mw": 737.0,
           "total_power_mw": 885.0,
-          "h100_equivalents": 889338.0495199596,
-          "performance_8bit_ops": 1.76e+21
+          "h100_equivalents": 1546235.4724608387,
+          "performance_8bit_ops": 3.06e+21
         },
         {
-          "date": "2028-05-13",
+          "date": "2029-02-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Buildings 3-11 are estimated to be operational. The grading for this revised 9-building plan was underway in May 2026, and we assume an average 2-year [build time](https://epoch.ai/data-insights/data-centers-buildout-speeds) from that point.",
-          "buildings_operational": 11.0,
-          "it_power_mw": 2263.0,
-          "total_power_mw": 2715.0,
-          "h100_equivalents": 4527539.161192521,
-          "performance_8bit_ops": 8.96e+21
+          "construction_status": "Buildings 3-6 are operational. This is estimated from Microsoft's June 2026 [community boards](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf), which plan the first four buildings in this area to complete construction in late 2028, to which we add the same 3-month operational lag we assume for Building 2. That schedule predates Microsoft's October 2026 [revision](https://wrjn.com/news/2026/10/18/mount-pleasant-data-center-plans-expand-in-lowers-building-sites-increasing-squarefootage) from nine to seven larger buildings, so we assume four of the seven finish in this first group.",
+          "buildings_operational": 6.0,
+          "it_power_mw": 1657.0,
+          "total_power_mw": 1988.0,
+          "h100_equivalents": 4300151.591712987,
+          "performance_8bit_ops": 8.51e+21
+        },
+        {
+          "date": "2030-03-30",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Buildings 7-9 are operational. Microsoft [plans](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf) the remaining buildings in this area to follow throughout 2028-2030. We assume construction finishes in early 2030, plus the same 3 months we assume for Building 2.",
+          "buildings_operational": 9.0,
+          "it_power_mw": 2347.0,
+          "total_power_mw": 2816.0,
+          "h100_equivalents": 7276402.223345124,
+          "performance_8bit_ops": 1.44e+22
         }
       ],
       "source": {
@@ -4838,20 +5006,20 @@
       "state_province": null,
       "observed_event_count": 5,
       "future_or_predicted_event_count": 2,
-      "first_observed_date": "2025-05-31",
+      "first_observed_date": "2025-05-01",
       "last_observed_date": "2026-08-30",
       "observed_events": [
         {
-          "date": "2025-05-31",
+          "date": "2025-05-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Land clearing: The former [crypto mining](https://web.archive.org/web/20250423225644/https://investor.galaxy.com/news/news-details/2025/Galaxy-Announces-Commitment-with-CoreWeave-to-Host-Additional-Artificial-Intelligence-and-High-Performance-Computing-Infrastructure-at-Helios-Data-Center-Campus/default.aspx) Helios site begins converting the first building and expanding, with land cleared for additional buildings.",
+          "construction_status": "Construction starts on Building 1: The former [crypto mining](https://web.archive.org/web/20250423225644/https://investor.galaxy.com/news/news-details/2025/Galaxy-Announces-Commitment-with-CoreWeave-to-Host-Additional-Artificial-Intelligence-and-High-Performance-Computing-Infrastructure-at-Helios-Data-Center-Campus/default.aspx) Helios site begins converting the first building and expanding, with land cleared for additional buildings. We can see construction activity throughout the site (e.g. to the pad just north of Building 1 and on the lot to the northeast of Building 1) starting in May.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2025-05-31",
+            "date": "2025-05-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -5153,20 +5321,20 @@
       "state_province": null,
       "observed_event_count": 4,
       "future_or_predicted_event_count": 0,
-      "first_observed_date": "2023-04-01",
+      "first_observed_date": "2023-11-28",
       "last_observed_date": "2026-07-01",
       "observed_events": [
         {
-          "date": "2023-04-01",
+          "date": "2023-11-28",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Land clearing begins for Building 1.",
+          "construction_status": "Land clearing around the area for Building 1",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2023-04-01",
+            "date": "2023-11-28",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -5195,8 +5363,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 69.0,
           "total_power_mw": 82.0,
-          "h100_equivalents": 95743.48069732188,
-          "performance_8bit_ops": 1.894763483e+20,
+          "h100_equivalents": 95743.3046993431,
+          "performance_8bit_ops": 1.89476e+20,
           "change_from_previous_observed_event": {
             "date": "2026-04-19",
             "delta_it_power_mw": 69.0,
@@ -5207,12 +5375,12 @@
         {
           "date": "2026-07-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Estimated full completion of the expanded row of cooling towers and backup generators for Building 1.",
+          "construction_status": "Estimated full completion of the expanded row of cooling towers and backup generators.",
           "buildings_operational": 1.0,
           "it_power_mw": 103.0,
           "total_power_mw": 123.0,
-          "h100_equivalents": 143580.85118746842,
-          "performance_8bit_ops": 2.841465045e+20,
+          "h100_equivalents": 143581.1015664477,
+          "performance_8bit_ops": 2.84147e+20,
           "change_from_previous_observed_event": {
             "date": "2026-07-01",
             "delta_it_power_mw": 34.0,
@@ -5680,8 +5848,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 38.0,
           "total_power_mw": 43.0,
-          "h100_equivalents": 20970.186963112683,
-          "performance_8bit_ops": 4.15e+19,
+          "h100_equivalents": 18393.12784234462,
+          "performance_8bit_ops": 3.64e+19,
           "change_from_previous_observed_event": {
             "date": "2025-07-01",
             "delta_it_power_mw": 38.0,
@@ -5696,8 +5864,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 38.0,
           "total_power_mw": 43.0,
-          "h100_equivalents": 20970.186963112683,
-          "performance_8bit_ops": 4.15e+19,
+          "h100_equivalents": 18393.12784234462,
+          "performance_8bit_ops": 3.64e+19,
           "change_from_previous_observed_event": {
             "date": "2025-08-01",
             "delta_it_power_mw": 0.0,
@@ -5712,8 +5880,8 @@
           "buildings_operational": 3.0,
           "it_power_mw": 171.0,
           "total_power_mw": 194.0,
-          "h100_equivalents": 94492.1677614957,
-          "performance_8bit_ops": 1.87e+20,
+          "h100_equivalents": 82870.1364325417,
+          "performance_8bit_ops": 1.64e+20,
           "change_from_previous_observed_event": {
             "date": "2025-11-01",
             "delta_it_power_mw": 133.0,
@@ -5728,8 +5896,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 221.0,
           "total_power_mw": 252.0,
-          "h100_equivalents": 122789.28751894896,
-          "performance_8bit_ops": 2.43e+20,
+          "h100_equivalents": 107630.11622031328,
+          "performance_8bit_ops": 2.13e+20,
           "change_from_previous_observed_event": {
             "date": "2025-12-01",
             "delta_it_power_mw": 50.0,
@@ -5744,8 +5912,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 221.0,
           "total_power_mw": 252.0,
-          "h100_equivalents": 122789.28751894896,
-          "performance_8bit_ops": 2.43e+20,
+          "h100_equivalents": 107630.11622031328,
+          "performance_8bit_ops": 2.13e+20,
           "change_from_previous_observed_event": {
             "date": "2026-03-05",
             "delta_it_power_mw": 0.0,
@@ -5760,8 +5928,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 221.0,
           "total_power_mw": 252.0,
-          "h100_equivalents": 122789.28751894896,
-          "performance_8bit_ops": 2.43e+20,
+          "h100_equivalents": 107630.11622031328,
+          "performance_8bit_ops": 2.13e+20,
           "change_from_previous_observed_event": {
             "date": "2026-05-06",
             "delta_it_power_mw": 0.0,
@@ -5778,8 +5946,8 @@
           "buildings_operational": 9.0,
           "it_power_mw": 700.0,
           "total_power_mw": 798.0,
-          "h100_equivalents": 388074.78524507326,
-          "performance_8bit_ops": 7.68e+20
+          "h100_equivalents": 340576.0485093482,
+          "performance_8bit_ops": 6.74e+20
         }
       ],
       "source": {
@@ -5875,22 +6043,22 @@
       "site_name": "Google Red Oak",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 3,
-      "future_or_predicted_event_count": 1,
-      "first_observed_date": "2023-04-30",
-      "last_observed_date": "2026-02-06",
+      "observed_event_count": 4,
+      "future_or_predicted_event_count": 0,
+      "first_observed_date": "2023-03-01",
+      "last_observed_date": "2026-12-01",
       "observed_events": [
         {
-          "date": "2023-04-30",
+          "date": "2023-03-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "First signs of development/land clearing",
+          "construction_status": "Land clearing begins.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2023-04-30",
+            "date": "2023-03-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -5927,20 +6095,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-01",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Building 2 is estimated to be operational.",
           "buildings_operational": 2.0,
           "it_power_mw": 154.0,
           "total_power_mw": 185.0,
           "h100_equivalents": 279434.0576048509,
-          "performance_8bit_ops": 5.53e+20
+          "performance_8bit_ops": 5.53e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-01",
+            "delta_it_power_mw": 77.0,
+            "delta_total_power_mw": 92.0,
+            "delta_buildings_operational": 1.0
+          }
         }
       ],
+      "future_or_predicted_events": [],
       "source": {
         "publisher": "Epoch AI",
         "dataset": "AI data centers / data center timelines",
@@ -6156,7 +6329,7 @@
         {
           "date": "2024-07-24",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Land clearing starts for new building.",
+          "construction_status": "Land clearing begins for new building.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -6249,7 +6422,7 @@
         {
           "date": "2023-10-31",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Start of construction for the first building, according to [Applied Digital](https://ir.applieddigital.com/news-events/press-releases/detail/75/applied-digital-announces-groundbreaking-of). CoreWeave was not leased yet at this site, but this is the construction start date we're using for relevance.",
+          "construction_status": "Land clearing begins. Start of construction for the first building, according to [Applied Digital](https://ir.applieddigital.com/news-events/press-releases/detail/75/applied-digital-announces-groundbreaking-of). CoreWeave was not leased yet at this site, but this is the construction start date we're using for relevance.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -6458,10 +6631,10 @@
       "site_name": "Huawei Horinger",
       "country": "China",
       "state_province": null,
-      "observed_event_count": 8,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 9,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2023-10-08",
-      "last_observed_date": "2026-08-18",
+      "last_observed_date": "2026-12-22",
       "observed_events": [
         {
           "date": "2023-10-08",
@@ -6590,19 +6763,25 @@
             "delta_total_power_mw": 103.80000000000001,
             "delta_buildings_operational": 1.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-22",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "In the West Zone, Building 2 is operational (estimate). A local government announcement said a \"completion acceptance filing\" was completed for Building 2 around September 23, 2026, \"marking a critical step toward the project's entry into operation\". We assume this corresponds to structural completion, since there was minimal construction activity by August 18th. We then allow 3 more months for a full fit-out of AI servers.",
           "buildings_operational": 4.0,
           "it_power_mw": 216.4,
           "total_power_mw": 270.5,
           "h100_equivalents": 103644.26478019201,
-          "performance_8bit_ops": 2.05112e+20
-        },
+          "performance_8bit_ops": 2.05112e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-22",
+            "delta_it_power_mw": 46.5,
+            "delta_total_power_mw": 58.099999999999994,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2028-02-17",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -6633,7 +6812,7 @@
         {
           "date": "2023-09-18",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Conversion starts at CTP-01 (Building 1). The data center was formerly owned by Capital One, now leased to CoreWeave. Source: https://www.datacenterdynamics.com/en/news/chirisa-secures-200-million-loan-to-fit-out-virginia-data-center-for-coreweave/",
+          "construction_status": "Construction start: conversion begins at CTP-01 (Building 1). The data center was formerly owned by Capital One, now leased to CoreWeave. Source: https://www.datacenterdynamics.com/en/news/chirisa-secures-200-million-loan-to-fit-out-virginia-data-center-for-coreweave/",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -7121,20 +7300,20 @@
       "state_province": null,
       "observed_event_count": 4,
       "future_or_predicted_event_count": 0,
-      "first_observed_date": "2024-05-30",
+      "first_observed_date": "2024-03-01",
       "last_observed_date": "2026-11-05",
       "observed_events": [
         {
-          "date": "2024-05-30",
+          "date": "2024-03-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Land clearing begins",
+          "construction_status": "Land clearing begins.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2024-05-30",
+            "date": "2024-03-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -7976,8 +8155,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 145.0,
           "total_power_mw": 196.0,
-          "h100_equivalents": 226233.83274381,
-          "performance_8bit_ops": 4.47716755e+20
+          "h100_equivalents": 257590.57857503791,
+          "performance_8bit_ops": 5.09771755e+20
         }
       ],
       "source": {
@@ -8075,20 +8254,20 @@
       "state_province": null,
       "observed_event_count": 3,
       "future_or_predicted_event_count": 1,
-      "first_observed_date": "2022-10-30",
+      "first_observed_date": "2023-08-01",
       "last_observed_date": "2026-05-01",
       "observed_events": [
         {
-          "date": "2022-10-30",
+          "date": "2023-08-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Construction beginning, as can be seen on satellite. Major renovations on western side of the non AI building (PX1), including adding generators and cooling towers. ",
+          "construction_status": "Land clearing begins for non-PX1 buildings. This is the first time where there is major activity not for PX1, namely, the staging/parking lots which are now visible.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2022-10-30",
+            "date": "2023-08-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -8551,8 +8730,8 @@
           "buildings_operational": 2.0,
           "it_power_mw": 233.0,
           "total_power_mw": 280.0,
-          "h100_equivalents": 540677.109651339,
-          "performance_8bit_ops": 1.07e+21
+          "h100_equivalents": 631632.1374431531,
+          "performance_8bit_ops": 1.25e+21
         }
       ],
       "source": {
@@ -8773,15 +8952,15 @@
       "site_name": "Anthropic Barber Lake",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 3,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 4,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2025-09-18",
-      "last_observed_date": "2026-07-30",
+      "last_observed_date": "2026-12-30",
       "observed_events": [
         {
           "date": "2025-09-18",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Site grading and civil works begin.",
+          "construction_status": "Land clearing begins.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -8825,19 +9004,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-30",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Building 1 Phase I is operational: 168 MW critical IT power (244 MW gross), running Google TPU v7 (chip type inferred, tagged likely). We estimate ~Dec 2026, about 3 months later than the disclosed target, because the site is shell-complete but not yet energized as of the Jul 2026 image. Disclosed target: [Cipher 2025-09-25 PR](https://www.globenewswire.com/news-release/2025/09/25/3156107/0/en/Cipher-Mining-Signs-168-MW-10-Year-AI-Hosting-Agreement-with-Fluidstack.html) states the 168 MW critical IT load is \"expected to be delivered by September 2026.\"",
           "buildings_operational": 1.0,
           "it_power_mw": 168.0,
           "total_power_mw": 244.0,
           "h100_equivalents": 234461.84941889843,
-          "performance_8bit_ops": 4.64e+20
-        },
+          "performance_8bit_ops": 4.64e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-30",
+            "delta_it_power_mw": 168.0,
+            "delta_total_power_mw": 244.0,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-04-30",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -8906,8 +9091,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 92.0,
           "total_power_mw": 124.0,
-          "h100_equivalents": 232945.93228903486,
-          "performance_8bit_ops": 4.61e+20
+          "h100_equivalents": 274381.0005053057,
+          "performance_8bit_ops": 5.43e+20
         }
       ],
       "source": {
@@ -8929,7 +9114,7 @@
         {
           "date": "2024-11-18",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Core Scientific, CoreWeave, and Port Muskogee publicly announce groundbreaking for the 100 MW Muskogee HPC data center. Core Scientific [says](https://investors.corescientific.com/news-events/press-releases/detail/99/core-scientific-and-port-muskogee-break-ground-on-100-mw-hpc-data-center) the site will provide about 70 MW of critical IT load for CoreWeave's NVIDIA GPUs.",
+          "construction_status": "Land clearing begins. Core Scientific, CoreWeave, and Port Muskogee publicly announce groundbreaking for the 100 MW Muskogee HPC data center. Core Scientific [says](https://investors.corescientific.com/news-events/press-releases/detail/99/core-scientific-and-port-muskogee-break-ground-on-100-mw-hpc-data-center) the site will provide about 70 MW of critical IT load for CoreWeave's NVIDIA GPUs.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -9054,8 +9239,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 336.0,
           "total_power_mw": 470.0,
-          "h100_equivalents": 853966.649823143,
-          "performance_8bit_ops": 1.69e+21
+          "h100_equivalents": 1005558.3628094997,
+          "performance_8bit_ops": 1.99e+21
         },
         {
           "date": "2027-11-11",
@@ -9064,8 +9249,8 @@
           "buildings_operational": 2.0,
           "it_power_mw": 672.0,
           "total_power_mw": 941.0,
-          "h100_equivalents": 1707933.299646286,
-          "performance_8bit_ops": 3.38e+21
+          "h100_equivalents": 2006063.6685194543,
+          "performance_8bit_ops": 3.97e+21
         }
       ],
       "source": {
@@ -9141,8 +9326,8 @@
           "buildings_operational": 2.0,
           "it_power_mw": 24.0,
           "total_power_mw": 34.0,
-          "h100_equivalents": 69460.58615462355,
-          "performance_8bit_ops": 1.374625e+20
+          "h100_equivalents": 81716.7761495705,
+          "performance_8bit_ops": 1.617175e+20
         },
         {
           "date": "2028-06-30",
@@ -9151,8 +9336,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 48.0,
           "total_power_mw": 67.0,
-          "h100_equivalents": 138912.3294593229,
-          "performance_8bit_ops": 2.749075e+20
+          "h100_equivalents": 163424.70944921678,
+          "performance_8bit_ops": 3.234175e+20
         }
       ],
       "source": {
@@ -9166,10 +9351,10 @@
       "site_name": "Goodnight",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 4,
+      "observed_event_count": 5,
       "future_or_predicted_event_count": 3,
       "first_observed_date": "2025-05-19",
-      "last_observed_date": "2026-04-16",
+      "last_observed_date": "2026-09-20",
       "observed_events": [
         {
           "date": "2025-05-19",
@@ -9234,6 +9419,22 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
+        },
+        {
+          "date": "2026-09-20",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Progress is made on all buildings. Buildings 1 and 2 now have fully installed cooling units. Both are also in the process of adding backup generators on their periphery. Collections of BESSUPS have been added around the site and west of the buildings we also see the foundations for a gas power generation facility, both of these developments follow the plans outlined in this [regulatory document](https://drive.google.com/file/d/1sI8t1MzjDTAEnn-yY4zv3SiiTCpruzSQ/view?usp=sharing). Given the amount of construction still surrounding Buildings 1 and 2, their full operability by the end of 2026 seems unlikely, as such we push their timeframe another three months.",
+          "buildings_operational": 0.0,
+          "it_power_mw": 0.0,
+          "total_power_mw": 0.0,
+          "h100_equivalents": 0.0,
+          "performance_8bit_ops": 0.0,
+          "change_from_previous_observed_event": {
+            "date": "2026-09-20",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
         }
       ],
       "future_or_predicted_events": [
@@ -9264,8 +9465,8 @@
           "buildings_operational": 6.0,
           "it_power_mw": 1006.0,
           "total_power_mw": 1294.1,
-          "h100_equivalents": 2278928.7518948964,
-          "performance_8bit_ops": 4.51e+21
+          "h100_equivalents": 2637695.8059626073,
+          "performance_8bit_ops": 5.22e+21
         }
       ],
       "source": {
@@ -9279,13 +9480,13 @@
       "site_name": "Google Cedar Rapids",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 4,
-      "future_or_predicted_event_count": 3,
-      "first_observed_date": "2024-06-14",
-      "last_observed_date": "2026-04-16",
+      "observed_event_count": 6,
+      "future_or_predicted_event_count": 4,
+      "first_observed_date": "2024-05-01",
+      "last_observed_date": "2026-10-23",
       "observed_events": [
         {
-          "date": "2024-06-14",
+          "date": "2024-05-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Land clearing begins.",
           "buildings_operational": 0.0,
@@ -9294,7 +9495,7 @@
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2024-06-14",
+            "date": "2024-05-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -9335,7 +9536,7 @@
         {
           "date": "2026-04-16",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Building 1's generators are still only about halfway in place, and ~1/2 the cooling towers are still under construction. Building 2 roofing has been completed, and visible foundations have been built for cooling towers and generators. ",
+          "construction_status": "Building 1's generators are still only about halfway in place, and ~1/2 the cooling towers are still under construction. Building 2 roofing has been completed, and visible foundations have been built for cooling towers and generators. This is based on high-resolution satellite imagery from this date.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -9347,38 +9548,80 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
+        },
+        {
+          "date": "2026-08-31",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Building 1 is nearing completion with seemingly all cooling installed. Building 2 has begun to install cooling and back up power equipment. Structures can be seen for 6 cooling towers which occupy half the space of a concrete foundation sized similarly to that of Building 1, suggesting the eventual installation of 12 towers. Building 3 has a finished roof and looks to be near ready to start installing cooling and backup power equipment. Ground has been cleared south of Building 3 that could accomodate a fourth building. This is based on high-resolution satellite imagery from this date.",
+          "buildings_operational": 0.0,
+          "it_power_mw": 0.0,
+          "total_power_mw": 0.0,
+          "h100_equivalents": 0.0,
+          "performance_8bit_ops": 0.0,
+          "change_from_previous_observed_event": {
+            "date": "2026-08-31",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
+        },
+        {
+          "date": "2026-10-23",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Building 1 looks almost externally complete, with cooling towers and water tanks installed, and a finished substation. However, only about half of its backup generators are installed. This is unchanged since December 2025, which suggests Google may install the remaining generators as Building 1 comes online, likely in phases. Building 2 is still under construction, with cooling and backup power equipment being installed on both sides. Building 3 has a finished roof but no cooling towers yet. The cleared lot south of Building 3, which is reserved for Building 4, is in use as a laydown yard. This is based on high-resolution satellite imagery from this date.",
+          "buildings_operational": 0.0,
+          "it_power_mw": 0.0,
+          "total_power_mw": 0.0,
+          "h100_equivalents": 0.0,
+          "performance_8bit_ops": 0.0,
+          "change_from_previous_observed_event": {
+            "date": "2026-10-23",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
         }
       ],
       "future_or_predicted_events": [
         {
           "date": "2026-12-31",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Building 1 is operational. There is still work to be done since April, and Q4 2026 operational estimate was based on visible progress then. ",
+          "construction_status": "Building 1 is operational. This is based on the visible progress in the Oct 23rd image, Alliant Energy reporting in [July](https://www.nasdaq.com/articles/alliant-energy-q2-earnings-call-highlights), and [October 2026](https://www.dailypolitical.com/2026/10/30/alliant-energy-q3-earnings-call-highlights.html) that Google had energized transmission service and was ramping load.",
           "buildings_operational": 1.0,
-          "it_power_mw": 87.0,
-          "total_power_mw": 105.0,
-          "h100_equivalents": 193466.39717028802,
-          "performance_8bit_ops": 3.8287e+20
+          "it_power_mw": 145.0,
+          "total_power_mw": 175.0,
+          "h100_equivalents": 323001.5159171299,
+          "performance_8bit_ops": 6.3922e+20
         },
         {
-          "date": "2027-02-22",
+          "date": "2027-08-28",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Building 2 is operational. Based on Google Omaha Building 3 taking about 14 months from starting the roof to operation.",
+          "construction_status": "Building 2 is operational. Based on construction being about 8 months behind Building 1.",
           "buildings_operational": 2.0,
-          "it_power_mw": 174.0,
-          "total_power_mw": 209.0,
-          "h100_equivalents": 415447.1955533097,
-          "performance_8bit_ops": 8.2217e+20
+          "it_power_mw": 291.0,
+          "total_power_mw": 349.0,
+          "h100_equivalents": 810914.6033350177,
+          "performance_8bit_ops": 1.6048e+21
         },
         {
-          "date": "2027-05-23",
+          "date": "2027-12-26",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Building 3 is operational. Earlier satellite images suggest it was about 3 months behind Building 2.",
+          "construction_status": "Building 3 is operational. Earlier satellite images suggest it was about 4 months behind Building 2.",
           "buildings_operational": 3.0,
-          "it_power_mw": 261.0,
-          "total_power_mw": 314.0,
-          "h100_equivalents": 670136.4325416877,
-          "performance_8bit_ops": 1.3262e+21
+          "it_power_mw": 436.0,
+          "total_power_mw": 524.0,
+          "h100_equivalents": 1370742.7993936331,
+          "performance_8bit_ops": 2.7127e+21
+        },
+        {
+          "date": "2029-03-23",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Building 4 is operational. As of October 2026 its lot was still only cleared and in use as a laydown yard, about where Building 1 was in August 2024. We apply Building 1's time from that stage to operation (about 29 months), starting from October 2026. This fits Alliant Energy's rate filing for a second Google load in Cedar Rapids ramping in 2029–2030.",
+          "buildings_operational": 4.0,
+          "it_power_mw": 582.0,
+          "total_power_mw": 698.0,
+          "h100_equivalents": 2484032.339565437,
+          "performance_8bit_ops": 4.9159e+21
         }
       ],
       "source": {
@@ -9392,22 +9635,22 @@
       "site_name": "Google Fort Wayne",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 6,
-      "future_or_predicted_event_count": 5,
-      "first_observed_date": "2024-04-01",
-      "last_observed_date": "2026-08-19",
+      "observed_event_count": 7,
+      "future_or_predicted_event_count": 4,
+      "first_observed_date": "2024-03-01",
+      "last_observed_date": "2026-12-01",
       "observed_events": [
         {
-          "date": "2024-04-01",
+          "date": "2024-03-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "First signs of development/land clearing",
+          "construction_status": "Land clearing begins.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2024-04-01",
+            "date": "2024-03-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -9492,19 +9735,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-01",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Estimated operational date of Building 2.",
           "buildings_operational": 1.0,
           "it_power_mw": 173.0,
           "total_power_mw": 207.0,
           "h100_equivalents": 383021.72814552806,
-          "performance_8bit_ops": 7.58e+20
-        },
+          "performance_8bit_ops": 7.58e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-01",
+            "delta_it_power_mw": 173.0,
+            "delta_total_power_mw": 207.0,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-03-31",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -9639,8 +9888,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 422.0,
           "total_power_mw": 570.0,
-          "h100_equivalents": 855159.1712986357,
-          "performance_8bit_ops": 1.69236e+21
+          "h100_equivalents": 971308.7417887823,
+          "performance_8bit_ops": 1.92222e+21
         }
       ],
       "source": {
@@ -9654,10 +9903,10 @@
       "site_name": "Meta Hyperion",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 3,
+      "observed_event_count": 4,
       "future_or_predicted_event_count": 2,
       "first_observed_date": "2024-12-20",
-      "last_observed_date": "2026-04-19",
+      "last_observed_date": "2026-09-19",
       "observed_events": [
         {
           "date": "2024-12-20",
@@ -9706,28 +9955,44 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
-          "date": "2026-12-01",
-          "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "New [power stations](https://drive.google.com/file/d/1D4eUHwEuirNi0g3IU_xGOti3PcC8fcXi/view?usp=sharing) are in service for a 1.8 GW load at Holly Ridge. However, the data center is still not operational.",
+          "date": "2026-09-19",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Satellite imagery shows Buildings 1-3 are complete and their cooling install nears completion. Building 4 is under construction. Building 5 roof is almost complete and cooling install continues. Building 6 roof is complete and cooling nears completion. Building 7 roof and cooling nears completion. Building 8 and cooling are under construction. There is an outline for Building 9 and cooling.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
-          "performance_8bit_ops": 0.0
+          "performance_8bit_ops": 0.0,
+          "change_from_previous_observed_event": {
+            "date": "2026-09-19",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
+        {
+          "date": "2028-12-31",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Entergy Louisiana estimates that two gas turbine generation facilities totaling 1508 MW adjacent to the Meta campus will be operational by the end of 2028. We believe that all nine buildings will be operational by the [estimated operational date of the two Franklin Farms gas turbine generators.](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=kPSEORuFQfU%3D)",
+          "buildings_operational": 9.0,
+          "it_power_mw": 1117.0,
+          "total_power_mw": 1508.0,
+          "h100_equivalents": 3336230.4194037393,
+          "performance_8bit_ops": 6.6024e+21
         },
         {
-          "date": "2028-01-01",
+          "date": "2029-12-31",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "First phase is operational, based on a [Meta blog post](https://drive.google.com/file/d/1PmFNgOwkPepwjpGIbNUuPJP0LNgIqe7l/view?usp=sharing). We assume that this aligns with the three natural gas turbines being completed, for a total of 2262 MW capacity, but that these turbines have a backup role. This is close to the 1800 MW of load requested from the grid. Meta [claims](https://engineering.fb.com/2025/09/29/data-infrastructure/metas-infrastructure-evolution-and-the-advent-of-ai/) that \"The Hyperion cluster will have a 5-gigawatt capacity once complete\", but so far there is no concrete evidence for this happening at the Holly Ridge site alone.",
+          "construction_status": "Entergy Louisiana estimates that the remaining gas turbine facility at a nearby site will come online in 2029.",
           "buildings_operational": 9.0,
-          "it_power_mw": 1632.0,
-          "total_power_mw": 2203.0,
-          "h100_equivalents": 4142944.4163719052,
-          "performance_8bit_ops": 8.198887e+21
+          "it_power_mw": 2064.0,
+          "total_power_mw": 2786.0,
+          "h100_equivalents": 6164386.0535624055,
+          "performance_8bit_ops": 1.219932e+22
         }
       ],
       "source": {
@@ -9912,8 +10177,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 214.0,
           "total_power_mw": 300.0,
-          "h100_equivalents": 545730.1667508843,
-          "performance_8bit_ops": 1.08e+21
+          "h100_equivalents": 641738.2516422436,
+          "performance_8bit_ops": 1.27e+21
         }
       ],
       "source": {
@@ -10089,7 +10354,7 @@
         {
           "date": "2025-10-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Construction and land clearing begins",
+          "construction_status": "Land clearing begins.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -10236,8 +10501,8 @@
           "buildings_operational": 1.0,
           "it_power_mw": 140.0,
           "total_power_mw": 196.0,
-          "h100_equivalents": 355229.9140980293,
-          "performance_8bit_ops": 7.03e+20
+          "h100_equivalents": 417887.8221323901,
+          "performance_8bit_ops": 8.27e+20
         },
         {
           "date": "2027-10-19",
@@ -10246,8 +10511,8 @@
           "buildings_operational": 2.0,
           "it_power_mw": 280.0,
           "total_power_mw": 392.0,
-          "h100_equivalents": 712481.0510358767,
-          "performance_8bit_ops": 1.41e+21
+          "h100_equivalents": 833754.4214249621,
+          "performance_8bit_ops": 1.65e+21
         },
         {
           "date": "2027-11-18",
@@ -10256,8 +10521,8 @@
           "buildings_operational": 3.0,
           "it_power_mw": 420.0,
           "total_power_mw": 588.0,
-          "h100_equivalents": 1066195.0480040424,
-          "performance_8bit_ops": 2.11e+21
+          "h100_equivalents": 1253158.1606872159,
+          "performance_8bit_ops": 2.48e+21
         },
         {
           "date": "2028-02-11",
@@ -10266,8 +10531,8 @@
           "buildings_operational": 4.0,
           "it_power_mw": 560.0,
           "total_power_mw": 784.0,
-          "h100_equivalents": 1419909.044972208,
-          "performance_8bit_ops": 2.81e+21
+          "h100_equivalents": 1672561.8999494694,
+          "performance_8bit_ops": 3.31e+21
         },
         {
           "date": "2028-03-08",
@@ -10276,8 +10541,8 @@
           "buildings_operational": 5.0,
           "it_power_mw": 700.0,
           "total_power_mw": 980.0,
-          "h100_equivalents": 1778676.0990399192,
-          "performance_8bit_ops": 3.52e+21
+          "h100_equivalents": 2091965.639211723,
+          "performance_8bit_ops": 4.14e+21
         },
         {
           "date": "2028-04-04",
@@ -10286,8 +10551,8 @@
           "buildings_operational": 6.0,
           "it_power_mw": 840.0,
           "total_power_mw": 1176.0,
-          "h100_equivalents": 2334512.379989894,
-          "performance_8bit_ops": 4.62e+21
+          "h100_equivalents": 2748863.0621526022,
+          "performance_8bit_ops": 5.44e+21
         },
         {
           "date": "2028-05-12",
@@ -10296,8 +10561,8 @@
           "buildings_operational": 7.0,
           "it_power_mw": 980.0,
           "total_power_mw": 1372.0,
-          "h100_equivalents": 2890348.6609398685,
-          "performance_8bit_ops": 5.72e+21
+          "h100_equivalents": 3400707.427993936,
+          "performance_8bit_ops": 6.73e+21
         },
         {
           "date": "2028-10-17",
@@ -10306,8 +10571,8 @@
           "buildings_operational": 8.0,
           "it_power_mw": 1120.0,
           "total_power_mw": 1568.0,
-          "h100_equivalents": 3451237.998989389,
-          "performance_8bit_ops": 6.83e+21
+          "h100_equivalents": 4057604.850934816,
+          "performance_8bit_ops": 8.03e+21
         },
         {
           "date": "2028-10-18",
@@ -10316,8 +10581,8 @@
           "buildings_operational": 9.0,
           "it_power_mw": 1260.0,
           "total_power_mw": 1764.0,
-          "h100_equivalents": 4007074.2799393632,
-          "performance_8bit_ops": 7.93e+21
+          "h100_equivalents": 4714502.273875695,
+          "performance_8bit_ops": 9.33e+21
         },
         {
           "date": "2028-11-11",
@@ -10326,8 +10591,8 @@
           "buildings_operational": 10.0,
           "it_power_mw": 1400.0,
           "total_power_mw": 1960.0,
-          "h100_equivalents": 4562910.560889338,
-          "performance_8bit_ops": 9.03e+21
+          "h100_equivalents": 5356240.525517939,
+          "performance_8bit_ops": 1.06e+22
         }
       ],
       "source": {
@@ -10341,10 +10606,10 @@
       "site_name": "OpenAI Stargate UAE",
       "country": "United Arab Emirates",
       "state_province": null,
-      "observed_event_count": 2,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 3,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2025-06-09",
-      "last_observed_date": "2025-11-16",
+      "last_observed_date": "2026-12-01",
       "observed_events": [
         {
           "date": "2025-06-09",
@@ -10377,19 +10642,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-01",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Building 1 and 2 are operational. The similar data center in Ajman, UAE was delayed by over a year, now due in December 2026 (compare [1](https://khaznadatacenters.com/press-release/khazna-expands-infrastructure-to-accelerate-uaes-leadership-in-artificial-intelligence/), [2](https://khaznadatacenters.com/press-release/khazna-announces-the-uaes-first-ai-optimized-data-center-and-the-largest-in-its-portfolio-powering-the-nations-drive-toward-ai-leadership/)). The buildings here looked 3-6 months behind the Ajman building as of November 2025, but they were moving faster. So we think Building 1 and 2 are on track for 200 MW by December 2026, along with the Ajman building.",
           "buildings_operational": 2.0,
           "it_power_mw": 200.0,
           "total_power_mw": 280.0,
           "h100_equivalents": 252652.85497726125,
-          "performance_8bit_ops": 5e+20
-        },
+          "performance_8bit_ops": 5e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-01",
+            "delta_it_power_mw": 200.0,
+            "delta_total_power_mw": 280.0,
+            "delta_buildings_operational": 2.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2028-01-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -10420,7 +10691,7 @@
         {
           "date": "2026-01-02",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Ground broken for the facility, land clearing begins for all buildings",
+          "construction_status": "Land clearing begins for all buildings",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -10491,11 +10762,11 @@
       "state_province": null,
       "observed_event_count": 5,
       "future_or_predicted_event_count": 2,
-      "first_observed_date": "2025-01-17",
+      "first_observed_date": "2024-12-01",
       "last_observed_date": "2026-10-23",
       "observed_events": [
         {
-          "date": "2025-01-17",
+          "date": "2024-12-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Land clearing begins for Building 1-3.",
           "buildings_operational": 0.0,
@@ -10504,7 +10775,7 @@
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2025-01-17",
+            "date": "2024-12-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
@@ -10593,8 +10864,8 @@
           "buildings_operational": 7.0,
           "it_power_mw": 1133.0,
           "total_power_mw": 1587.0,
-          "h100_equivalents": 2250548.600358449,
-          "performance_8bit_ops": 4.45383568010937e+21
+          "h100_equivalents": 2557619.7372479383,
+          "performance_8bit_ops": 5.06152946001367e+21
         }
       ],
       "source": {
@@ -10608,41 +10879,25 @@
       "site_name": "QTS Eagle Mountain",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 3,
+      "observed_event_count": 2,
       "future_or_predicted_event_count": 2,
-      "first_observed_date": "2023-10-01",
+      "first_observed_date": "2024-04-01",
       "last_observed_date": "2026-05-02",
       "observed_events": [
         {
-          "date": "2023-10-01",
+          "date": "2024-04-01",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "First signs of site preparation show up on satellite imagery.",
+          "construction_status": "Land clearing begins on an area that is specific to QTS's site.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
           "h100_equivalents": 0.0,
           "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2023-10-01",
+            "date": "2024-04-01",
             "delta_it_power_mw": null,
             "delta_total_power_mw": null,
             "delta_buildings_operational": null
-          }
-        },
-        {
-          "date": "2025-09-08",
-          "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Site preparation continues. Outline of a first building that is not the data center of interest Buildings 1 or 2 is visible. ",
-          "buildings_operational": 0.0,
-          "it_power_mw": 0.0,
-          "total_power_mw": 0.0,
-          "h100_equivalents": 0.0,
-          "performance_8bit_ops": 0.0,
-          "change_from_previous_observed_event": {
-            "date": "2025-09-08",
-            "delta_it_power_mw": 0.0,
-            "delta_total_power_mw": 0.0,
-            "delta_buildings_operational": 0.0
           }
         },
         {

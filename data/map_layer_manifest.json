@@ -63,10 +63,10 @@
     {
       "id": "MISO_COMPLETE_QUEUE",
       "label": "MISO complete public queue",
-      "records": 4097,
+      "records": 4138,
       "mapped_records": null,
-      "records_ge_100mw": 3154,
-      "unresolved_ge_100_location": 362,
+      "records_ge_100mw": 2749,
+      "unresolved_ge_100_location": 383,
       "geometry": "queue record mapped where public location exists; unresolved records remain non-spatial",
       "additive_to_core": false,
       "file": "data/miso_public_queue.json"
@@ -74,9 +74,9 @@
     {
       "id": "SPP_ACTIVE_QUEUE",
       "label": "SPP active public queue",
-      "records": 3079,
+      "records": 3083,
       "mapped_records": null,
-      "records_ge_100mw": 2335,
+      "records_ge_100mw": 2339,
       "geometry": "queue record geography",
       "additive_to_core": false,
       "file": "data/spp_public_queue.json"
@@ -118,15 +118,16 @@
     {
       "id": "BPA_LARGE_LOAD",
       "label": "BPA large-load request layer",
-      "records": 132,
+      "records": 134,
       "mapped_records": 25,
       "geometry": "project/POI geography where the retained source supports it; display precision is preserved",
       "additive_to_core": false,
-      "source_capture_date": "2026-11-18",
+      "source_capture_date": "2026-12-30",
       "unlocated_records": [
         "BPA-L0221",
         "BPA-L0555",
         "BPA-L0712",
+        "BPA-L0716",
         "BPA-L0359",
         "BPA-L0396",
         "BPA-L0521",
@@ -170,6 +171,7 @@
         "BPA-L0657",
         "BPA-L0700",
         "BPA-L0709",
+        "BPA-L0715",
         "BPA-L0489",
         "BPA-L0385",
         "BPA-L0397",
@@ -233,8 +235,8 @@
         "BPA-L0710"
       ],
       "file": "data/bpa_large_load_registry.json",
-      "status": "official BPA workbook snapshot; 132 parsed L-series load requests; 25 retain display geometry by prior request-ID match",
-      "source_sha256": "5b9cd000e6e7e3c51f0d9e2eab7fafa94e4d1f834d22af6bfbef31771df347c5"
+      "status": "official BPA workbook snapshot; 134 parsed L-series load requests; 25 retain display geometry by prior request-ID match",
+      "source_sha256": "762827d9bae2bc42d419801a57d48d7bfb24440457bc58714993e914f7d322cf"
     }
   ],
   "accounting_note": "Layer counts are not summed across overlays. Missing map coordinates never receive invented site geography. Jurisdiction/state/service-area display points are labeled as display geometry, not facility coordinates."

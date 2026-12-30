@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-18",
+  "checked_on": "2026-12-30",
   "upstream_url": "https://epoch.ai/data/data_centers/data_centers.csv",
-  "upstream_row_count": 96,
+  "upstream_row_count": 102,
   "reference_universe_size": 93,
-  "reference_sites_published_upstream": 93,
-  "reference_sites_carried_forward": [],
+  "reference_sites_published_upstream": 92,
+  "reference_sites_carried_forward": [
+    {
+      "epoch_id": "EPOCH-83ca909f7eb211c7",
+      "name": "Google Mesa",
+      "country": "United States",
+      "address": "",
+      "owner": "Google #confident",
+      "current_power_mw": 183,
+      "current_h100_equivalents": 289540.17180394137
+    }
+  ],
   "upstream_sites_outside_reference_universe": [
+    {
+      "epoch_id": "EPOCH-d73e689b158af99b",
+      "name": "Google Mesa",
+      "country": "United States",
+      "address": "East Elliot Road & S Sossaman Rd, Arizona 85212",
+      "owner": "Google #confident",
+      "current_power_mw": 183,
+      "current_h100_equivalents": 289540.17180394137,
+      "possible_edit_of": "EPOCH-83ca909f7eb211c7"
+    },
     {
       "epoch_id": "EPOCH-8739d6815edebc10",
       "name": "Bridge Data Centres MY06",
@@ -28,6 +48,16 @@
       "possible_edit_of": null
     },
     {
+      "epoch_id": "EPOCH-9ce333db8f26a07d",
+      "name": "China Unicom Hohhot",
+      "country": "China",
+      "address": "",
+      "owner": "China Unicom #confident",
+      "current_power_mw": 105,
+      "current_h100_equivalents": 70976.84133400707,
+      "possible_edit_of": null
+    },
+    {
       "epoch_id": "EPOCH-793dcf449f1d9414",
       "name": "Envision Galaxy Ulanqab",
       "country": "China",
@@ -36,12 +66,62 @@
       "current_power_mw": 118,
       "current_h100_equivalents": 47931.27842344619,
       "possible_edit_of": null
+    },
+    {
+      "epoch_id": "EPOCH-34578f966c5bde22",
+      "name": "China Mobile Horinger",
+      "country": "China",
+      "address": "Yun Zhan Xi Jie, He Lin Ge Er Xian, Hu He Hao Te Shi, Nei Meng Gu Zi Zhi Qu, China, 010111",
+      "owner": "China Mobile #confident",
+      "current_power_mw": 72,
+      "current_h100_equivalents": 34916.6245578575,
+      "possible_edit_of": null
+    },
+    {
+      "epoch_id": "EPOCH-e14596c45c56970c",
+      "name": "Mistral Bruyères-le-Châtel",
+      "country": "France",
+      "address": "2 Rue de la Libération, 91680",
+      "owner": "Mistral AI #likely",
+      "current_power_mw": 31,
+      "current_h100_equivalents": 34866.09398686205,
+      "possible_edit_of": null
+    },
+    {
+      "epoch_id": "EPOCH-eff50eee5a06ec27",
+      "name": "Anthropic Abernathy",
+      "country": "United States",
+      "address": "1414 Farm to Market Rd 54, Abernathy, TX 79311",
+      "owner": "AI XPV Platform #confident",
+      "current_power_mw": 0,
+      "current_h100_equivalents": 0,
+      "possible_edit_of": null
+    },
+    {
+      "epoch_id": "EPOCH-46ca5e00d5e99711",
+      "name": "Anthropic River Bend",
+      "country": "United States",
+      "address": "PM7P+P3, St. Francisville, LA 70775",
+      "owner": "AI XPV Platform #confident",
+      "current_power_mw": 0,
+      "current_h100_equivalents": 0,
+      "possible_edit_of": null
+    },
+    {
+      "epoch_id": "EPOCH-c9e2997a616faa4c",
+      "name": "Starbase",
+      "country": "United States",
+      "address": "40193 TX 4, Starbase, TX 78521",
+      "owner": "SpaceXSI #confident",
+      "current_power_mw": 0,
+      "current_h100_equivalents": 0,
+      "possible_edit_of": null
     }
   ],
   "upstream_sha256": {
-    "data_centers.csv": "ffdcc0422b3b8a800cbb072132ea6b5fec12c264fb8fa3cefc5f07e1ba7fd4d9",
-    "data_center_timelines.csv": "83c4bffe13ead07957fdf3f0f28d8ee98bcc445b1e5e034b65ff9964548e7261",
-    "data_centers_chip_quantities.csv": "1d9f4cbb431740643ff9a96e6db3f0cfee1acf72e54e9a4b8cf2c40a302b9ee0"
+    "data_centers.csv": "0c371499769c7aad1e9feb38f697770c2e1cebaeae27f21d1b2db3891527fc8e",
+    "data_center_timelines.csv": "9873590852e284e4e19708b43a01ecc0905ee3be36f36a02c4a55743abfc9850",
+    "data_centers_chip_quantities.csv": "61d129b33715fd633cca2a11c59d032fd00c15c55e4a593e986cbcdb3c76d6bd"
   },
   "policy": "The Track 3 reference universe is frozen to the curated site-evidence layer. Sites Epoch adds later are listed here as a research queue; they join the universe only through a reviewed re-base. A reference site that Epoch renames, edits or removes keeps its last retained row and is listed as carried forward."
 }

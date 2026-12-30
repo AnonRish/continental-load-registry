@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-11-18T15:53:03Z",
+  "generated_on": "2026-12-30T14:35:27Z",
   "description": "Official publisher/source catalog for facility research records. Capture dates describe the source data used for the current registry record; they do not imply the publisher is unchanged today.",
   "sources": {
     "PJM": {
@@ -17,9 +17,9 @@
       "source_file": null,
       "source_sha256": null,
       "latest_public_snapshot": {
-        "captured_at": "2026-11-18T15:51:02Z",
+        "captured_at": "2026-12-30T14:33:43Z",
         "file": "data/pjm_cycle_public_queue.json",
-        "sha256": "67bc1fc203d783297fe93885c773992e6b9b463bd90fad2b1f47ad7bb8d48e05",
+        "sha256": "08b77335e219aeca5cc09b078be8b199c4df1fc5ca34bc4caca341d3e4b408f3",
         "basis": "Latest successful complete public queue snapshot (non-additive layer; not the core registry rows)."
       }
     },
@@ -37,9 +37,9 @@
       "source_file": null,
       "source_sha256": null,
       "latest_raw_capture": {
-        "captured_at": "2026-11-18T15:51:12.741323+00:00",
+        "captured_at": "2026-12-30T14:33:52.294823+00:00",
         "file": "data/automation/auxiliary_sources/ercot_gis_source.bin",
-        "sha256": "d0b05cb6ed7420bdbc7cf45eef6e141e7238a7ef509ea1cb311a9a72a05b4cbf",
+        "sha256": "1bb79a0e6b9f281cff8ac873fefc0ee03289fc592a4aabd022735e63652f37c3",
         "basis": "Latest successful raw publisher page/file capture (not the core registry rows)."
       }
     },
@@ -54,9 +54,9 @@
       "raw_capture_retained": false,
       "notes": "The retained SPP source does not publish applicant names in the registry build.",
       "latest_public_snapshot": {
-        "captured_at": "2026-11-18T15:51:04Z",
+        "captured_at": "2026-12-30T14:33:46Z",
         "file": "data/spp_public_queue.json",
-        "sha256": "7c0afdc60ac60626452f59b8caa09886b1c0b43e647f3e9dd0da042477da6341",
+        "sha256": "62cf327694bb170c39ffba5a2b622279688d11d8b79d05e945e86e1a9c68fa7f",
         "basis": "Latest successful complete public queue snapshot (non-additive layer; not the core registry rows)."
       }
     },
@@ -74,9 +74,9 @@
       "raw_capture_retained": false,
       "notes": "The parsed source bytes are identified by SHA-256 in SOURCES.md but are not bundled in the repository.",
       "latest_public_snapshot": {
-        "captured_at": "2026-11-18T15:50:15Z",
+        "captured_at": "2026-12-30T14:33:09Z",
         "file": "data/miso_public_queue.json",
-        "sha256": "da3ec027fa5785b8381d5bc045a4d7827ba9b0ad44d2b508b992c37532f21368",
+        "sha256": "d11c4991e68b5ece5c158388f08b664795aefc7a3b2cbf6301d9bcf1be24280c",
         "basis": "Latest successful complete public queue snapshot (non-additive layer; not the core registry rows)."
       }
     },
@@ -93,9 +93,9 @@
       "raw_capture_retained": false,
       "notes": "Earlier clusters and serial projects are outside this source file; these rows are therefore a floor for CAISO coverage.",
       "latest_public_snapshot": {
-        "captured_at": "2026-11-18T15:50:14Z",
+        "captured_at": "2026-12-30T14:33:08Z",
         "file": "data/caiso_public_queue.json",
-        "sha256": "a14dafa2a25a4375a33f0459631e8dface73d30ab32279983f67f6c6ca142ed6",
+        "sha256": "d50977b2dcd5bb9242b8538f4dcf82062c0064f83192bb8626ee0e82656cba05",
         "basis": "Latest successful complete public queue snapshot (non-additive layer; not the core registry rows)."
       }
     },
@@ -112,7 +112,7 @@
       "source_sha256": "8158c0eb16ef93ce0a4f9f0dd8316d5680edbefbaeaab3758d7eded2e53c8e9b",
       "raw_capture_retained": false,
       "notes": "NYISO is one of the newer sources that publishes applicant names in the retained snapshot.",
-      "last_attempt_at": "2026-11-18T15:50:29Z",
+      "last_attempt_at": "2026-12-30T14:33:22Z",
       "last_attempt_status": "SOURCE_UNAVAILABLE_AT_CAPTURE"
     },
     "ISO-NE": {
@@ -128,9 +128,9 @@
       "raw_capture_retained": false,
       "notes": "The retained public table does not expose study stage, so the registry's status bucket is a documented normalization rather than a literal source label.",
       "latest_raw_capture": {
-        "captured_at": "2026-11-18T15:51:12.741323+00:00",
+        "captured_at": "2026-12-30T14:33:52.294823+00:00",
         "file": "data/automation/auxiliary_sources/iso_ne_public_queue.html",
-        "sha256": "6ef75ab190076639630306d9440514797c5d109db45b036089dc3f61fb2af5f6",
+        "sha256": "03ebd61f9a2c4208d9f5b12873af84e21c151164f4deeb01861504c09cee1df4",
         "basis": "Latest successful raw publisher page/file capture (not the core registry rows)."
       }
     },
@@ -145,9 +145,9 @@
       "raw_capture_retained": false,
       "notes": "The registry's county/zone column is an IESO electrical zone for IESO rows, not a municipality.",
       "latest_raw_capture": {
-        "captured_at": "2026-11-18T15:51:12.741323+00:00",
+        "captured_at": "2026-12-30T14:33:52.294823+00:00",
         "file": "data/automation/auxiliary_sources/ieso_application_status.html",
-        "sha256": "abd657abbbe04ade4cb47c2b3d363d53281d02fe6477f37c32289e19d1c467cb",
+        "sha256": "3ba653b8f1f873857b937e912b7f55eeb0f468243b01431f4eb252f95b042933",
         "basis": "Latest successful raw publisher page/file capture (not the core registry rows)."
       }
     },
@@ -165,14 +165,14 @@
       "raw_capture_retained": false,
       "notes": "The registry's county/zone column is the AESO planning area/hub field for these rows.",
       "latest_raw_capture": {
-        "captured_at": "2026-11-18T15:51:12.741323+00:00",
+        "captured_at": "2026-12-30T14:33:52.294823+00:00",
         "file": "data/automation/auxiliary_sources/aeso_connection_project_list.xlsx",
         "sha256": "5371af07cde3ae2afac6e92be7c094f3baad093a1b83d6c975d494b8e0e6192d",
         "basis": "Latest successful raw publisher page/file capture (not the core registry rows)."
       }
     }
   },
-  "last_metadata_refresh_utc": "2026-11-18T15:53:03Z",
+  "last_metadata_refresh_utc": "2026-12-30T14:35:27Z",
   "metadata_refresh_policy": "capture_* and source_* fields describe the bytes the core registry rows came from and change only when those rows are re-captured. The daily complete-queue and raw-page captures are recorded separately under latest_public_snapshot / latest_raw_capture.",
   "metadata_refresh_updated_sources": [
     "AESO",
