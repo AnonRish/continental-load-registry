@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:31:59+00:00",
+  "generated_at": "2026-12-31T14:44:18+00:00",
   "source": {
     "name": "AI Data Center Index",
     "operators_api": "https://aidatacenterindex.com/api/operators.json",
@@ -15610,42 +15610,10 @@
         }
       },
       "source_url": "https://aidatacenterindex.com/operators/national-supercomputing-centre-nscc-singapore/index.json",
-      "loaded": true,
-      "facility_count_loaded": 1,
-      "taxonomy": {
-        "type": "operator",
-        "name": "National Supercomputing Centre (NSCC) Singapore",
-        "slug": "national-supercomputing-centre-nscc-singapore",
-        "item_count": 1,
-        "total_megawatts": 0
-      },
-      "items": [
-        {
-          "id": "nscc-aspire2a-supercomputer-singapore",
-          "title": "NSCC ASPIRE-2A Supercomputer (Singapore)",
-          "url": "https://aidatacenterindex.com/datacenters/nscc-aspire2a-supercomputer-singapore.html",
-          "megawatts": null,
-          "companies": [
-            "National Supercomputing Centre (NSCC) Singapore",
-            "National Research Foundation Singapore"
-          ],
-          "country": "Singapore",
-          "region": "Singapore",
-          "city": "Singapore",
-          "status": "operational",
-          "energy_type": "Grid (high-efficiency cooling)",
-          "ai_focus": "National AI and HPC services",
-          "start_year": 2022,
-          "lat": 1.295,
-          "lng": 103.773,
-          "sources": [
-            "https://www.nscc.sg/aspire-2a/",
-            "https://www.nscc.sg/aspire-2a-plus/",
-            "https://www.pmo.gov.sg/newsroom/dpm-heng-swee-keat-at-the-launch-of-the-national-supercomputing-centre-singapore/",
-            "https://top500.org/site/50631/"
-          ]
-        }
-      ]
+      "loaded": false,
+      "facility_count_loaded": 0,
+      "error": "https://aidatacenterindex.com/operators/national-supercomputing-centre-nscc-singapore/index.json: HTTP Error 429: Too Many Requests",
+      "items": []
     },
     {
       "name": "National Research Foundation Singapore",
@@ -16170,10 +16138,40 @@
         }
       },
       "source_url": "https://aidatacenterindex.com/operators/uk-government/index.json",
-      "loaded": false,
-      "facility_count_loaded": 0,
-      "error": "https://aidatacenterindex.com/operators/uk-government/index.json: HTTP Error 429: Too Many Requests",
-      "items": []
+      "loaded": true,
+      "facility_count_loaded": 1,
+      "taxonomy": {
+        "type": "operator",
+        "name": "UK Government",
+        "slug": "uk-government",
+        "item_count": 1,
+        "total_megawatts": 470
+      },
+      "items": [
+        {
+          "id": "rolls-royce-smr-data-center-initiative",
+          "title": "Rolls-Royce SMR-Powered Data Center Initiative",
+          "url": "https://aidatacenterindex.com/datacenters/rolls-royce-smr-data-center-initiative.html",
+          "megawatts": 470,
+          "companies": [
+            "Rolls-Royce",
+            "UK Government"
+          ],
+          "country": "United Kingdom",
+          "region": "Europe",
+          "city": "London",
+          "status": "planned",
+          "energy_type": "Nuclear (Small Modular Reactors)",
+          "ai_focus": "General Cloud",
+          "start_year": null,
+          "lat": 51.5072,
+          "lng": -0.1276,
+          "sources": [
+            "https://www.thetimes.co.uk/article/nuclear-powered-data-centres-looking-to-become-cost-effective-qpgskj8xv",
+            "https://www.datacenterdynamics.com/en/news/rolls-royce-aims-to-power-data-centers-with-small-nuclear-reactors/"
+          ]
+        }
+      ]
     },
     {
       "name": "Romanian Ministry of Economy",
@@ -33715,37 +33713,35 @@
       ]
     },
     {
-      "id": "nscc-aspire2a-supercomputer-singapore",
+      "id": "rolls-royce-smr-data-center-initiative",
       "source_variants": [
         {
-          "operator": "National Supercomputing Centre (NSCC) Singapore",
-          "operator_slug": "national-supercomputing-centre-nscc-singapore",
+          "operator": "UK Government",
+          "operator_slug": "uk-government",
           "record": {
-            "id": "nscc-aspire2a-supercomputer-singapore",
-            "title": "NSCC ASPIRE-2A Supercomputer (Singapore)",
-            "url": "https://aidatacenterindex.com/datacenters/nscc-aspire2a-supercomputer-singapore.html",
-            "megawatts": null,
+            "id": "rolls-royce-smr-data-center-initiative",
+            "title": "Rolls-Royce SMR-Powered Data Center Initiative",
+            "url": "https://aidatacenterindex.com/datacenters/rolls-royce-smr-data-center-initiative.html",
+            "megawatts": 470,
             "companies": [
-              "National Supercomputing Centre (NSCC) Singapore",
-              "National Research Foundation Singapore"
+              "Rolls-Royce",
+              "UK Government"
             ],
-            "country": "Singapore",
-            "region": "Singapore",
-            "city": "Singapore",
-            "status": "operational",
-            "energy_type": "Grid (high-efficiency cooling)",
-            "ai_focus": "National AI and HPC services",
-            "start_year": 2022,
-            "lat": 1.295,
-            "lng": 103.773,
+            "country": "United Kingdom",
+            "region": "Europe",
+            "city": "London",
+            "status": "planned",
+            "energy_type": "Nuclear (Small Modular Reactors)",
+            "ai_focus": "General Cloud",
+            "start_year": null,
+            "lat": 51.5072,
+            "lng": -0.1276,
             "sources": [
-              "https://www.nscc.sg/aspire-2a/",
-              "https://www.nscc.sg/aspire-2a-plus/",
-              "https://www.pmo.gov.sg/newsroom/dpm-heng-swee-keat-at-the-launch-of-the-national-supercomputing-centre-singapore/",
-              "https://top500.org/site/50631/"
+              "https://www.thetimes.co.uk/article/nuclear-powered-data-centres-looking-to-become-cost-effective-qpgskj8xv",
+              "https://www.datacenterdynamics.com/en/news/rolls-royce-aims-to-power-data-centers-with-small-nuclear-reactors/"
             ]
           },
-          "source_url": "https://aidatacenterindex.com/operators/national-supercomputing-centre-nscc-singapore/index.json"
+          "source_url": "https://aidatacenterindex.com/operators/uk-government/index.json"
         }
       ]
     },
@@ -36956,9 +36952,9 @@
       "facility_id": "nextera-duane-arnold-nuclear-plant-reactivation"
     },
     {
-      "operator": "National Supercomputing Centre (NSCC) Singapore",
-      "operator_slug": "national-supercomputing-centre-nscc-singapore",
-      "facility_id": "nscc-aspire2a-supercomputer-singapore"
+      "operator": "UK Government",
+      "operator_slug": "uk-government",
+      "facility_id": "rolls-royce-smr-data-center-initiative"
     },
     {
       "operator": "Romanian Ministry of Economy",

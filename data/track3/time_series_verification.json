@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-30T14:34:02.026010+00:00",
-  "today_utc": "2026-12-30",
+  "generated_on": "2026-12-31T14:46:36.850884+00:00",
+  "today_utc": "2026-12-31",
   "title": "Track 3 time-series verification layer",
   "semantics": "This artifact separates observed source records, derived event-to-event changes, future/predicted records, aggregate historical queue material, and research gaps. Missing time-series evidence is not interpreted as absence.",
   "summary": {
@@ -9,8 +9,8 @@
     "timeline_source_row_count": 568,
     "timeline_rows_unmatched_to_epoch_site": 0,
     "sites_with_observed_timeline": 93,
-    "observed_timeline_event_count": 477,
-    "future_or_predicted_timeline_event_count": 91,
+    "observed_timeline_event_count": 485,
+    "future_or_predicted_timeline_event_count": 83,
     "sites_with_multiple_observed_points": 93,
     "site_level_annual_power_snapshot_count": 6,
     "caiso_historical_series_record_count": 8,
@@ -27,7 +27,7 @@
       "id": "MONTHLY_QUARTERLY_MW_CHANGES",
       "item": "Monthly/quarterly MW changes",
       "status": "DERIVED_IRREGULAR_EVENT_SERIES",
-      "coverage": "477 observed Epoch timeline events are retained with event-to-event MW deltas; quarterly aggregation is available, but the source is irregular dated observations rather than a uniform monthly meter series."
+      "coverage": "485 observed Epoch timeline events are retained with event-to-event MW deltas; quarterly aggregation is available, but the source is irregular dated observations rather than a uniform monthly meter series."
     },
     {
       "id": "QUEUE_TO_OPERATION_TIMELINE",
@@ -200,10 +200,10 @@
     },
     {
       "quarter": "2026-Q4",
-      "it_power_delta_mw": 1943.722,
-      "total_power_delta_mw": 2561.01,
-      "building_delta": 25.0,
-      "site_change_event_count": 19
+      "it_power_delta_mw": 3089.822,
+      "total_power_delta_mw": 4103.65,
+      "building_delta": 36.0,
+      "site_change_event_count": 27
     }
   ],
   "annual_electricity_consumption_snapshots": [
@@ -6414,10 +6414,10 @@
       "site_name": "CoreWeave Ellendale ND",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 7,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 8,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2023-10-31",
-      "last_observed_date": "2026-06-30",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2023-10-31",
@@ -6530,19 +6530,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "According to the [schedule](https://ir.applieddigital.com/news-events/press-releases/detail/128/applied-digital-finalizes-additional-150mw-lease-with), Building 2 should be online sometime in the second half of 2026. We can estimate the end of 2026 for 250 MW operational.",
           "buildings_operational": 2.0,
           "it_power_mw": 88.0,
           "total_power_mw": 114.0,
           "h100_equivalents": 300151.59171298635,
-          "performance_8bit_ops": 5.94e+20
-        },
+          "performance_8bit_ops": 5.94e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 20.0,
+            "delta_total_power_mw": 26.0,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-06-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -7380,10 +7386,10 @@
       "site_name": "Huawei Wuhu",
       "country": "China",
       "state_province": null,
-      "observed_event_count": 8,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 9,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2022-12-01",
-      "last_observed_date": "2026-11-01",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2022-12-01",
@@ -7512,19 +7518,25 @@
             "delta_total_power_mw": 54.0,
             "delta_buildings_operational": 1.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Six buildings are operational. On the north campus, building 6, the larger building, is operational assuming a 3-month fit-out if it is structurally complete in September. We assume Building 6 is about 3.7x more power than one of the previous buildings, based on the size and quantity of cooling and backup generator equipment observed in satellite imagery. As with the other buildings, we assume 65% rack occupancy.",
           "buildings_operational": 6.0,
           "it_power_mw": 360.0,
           "total_power_mw": 468.0,
           "h100_equivalents": 119460.83880747852,
-          "performance_8bit_ops": 2.36413e+20
-        },
+          "performance_8bit_ops": 2.36413e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 163.0,
+            "delta_total_power_mw": 212.0,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-12-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -8827,10 +8839,10 @@
       "site_name": "Nscale Keflavik",
       "country": "Iceland",
       "state_province": null,
-      "observed_event_count": 6,
-      "future_or_predicted_event_count": 1,
+      "observed_event_count": 7,
+      "future_or_predicted_event_count": 0,
       "first_observed_date": "2022-07-08",
-      "last_observed_date": "2026-07-27",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2022-07-08",
@@ -8927,20 +8939,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Full 15 MW AI deployment projected operational. [Nscale and Verne announced](https://www.nscale.com/press-releases/nscale-and-verne) a 15 MW deployment across Verne's Iceland campus during 2026. We're modeling the end of the year as the completion date based on this announcement and the progress visible. ",
           "buildings_operational": 1.0,
           "it_power_mw": 10.21,
           "total_power_mw": 13.28,
           "h100_equivalents": 11642.243557352198,
-          "performance_8bit_ops": 2.304e+19
+          "performance_8bit_ops": 2.304e+19,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 5.1000000000000005,
+            "delta_total_power_mw": 6.64,
+            "delta_buildings_operational": 0.0
+          }
         }
       ],
+      "future_or_predicted_events": [],
       "source": {
         "publisher": "Epoch AI",
         "dataset": "AI data centers / data center timelines",
@@ -9106,10 +9123,10 @@
       "site_name": "CoreWeave Muskogee OK",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 3,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 4,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2024-11-18",
-      "last_observed_date": "2026-06-13",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2024-11-18",
@@ -9158,19 +9175,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Estimating building 1 is operational by the end of the year, judging from the building currently completed, the completed power substation to the southwest. The surrounding yard work/construction will likely still take several months, judging from the slow pace.",
           "buildings_operational": 1.0,
           "it_power_mw": 70.0,
           "total_power_mw": 98.0,
           "h100_equivalents": 90955.02779181405,
-          "performance_8bit_ops": 1.8e+20
-        },
+          "performance_8bit_ops": 1.8e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 70.0,
+            "delta_total_power_mw": 98.0,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-12-31",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -9480,10 +9503,10 @@
       "site_name": "Google Cedar Rapids",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 6,
-      "future_or_predicted_event_count": 4,
+      "observed_event_count": 7,
+      "future_or_predicted_event_count": 3,
       "first_observed_date": "2024-05-01",
-      "last_observed_date": "2026-10-23",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2024-05-01",
@@ -9580,19 +9603,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Building 1 is operational. This is based on the visible progress in the Oct 23rd image, Alliant Energy reporting in [July](https://www.nasdaq.com/articles/alliant-energy-q2-earnings-call-highlights), and [October 2026](https://www.dailypolitical.com/2026/10/30/alliant-energy-q3-earnings-call-highlights.html) that Google had energized transmission service and was ramping load.",
           "buildings_operational": 1.0,
           "it_power_mw": 145.0,
           "total_power_mw": 175.0,
           "h100_equivalents": 323001.5159171299,
-          "performance_8bit_ops": 6.3922e+20
-        },
+          "performance_8bit_ops": 6.3922e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 145.0,
+            "delta_total_power_mw": 175.0,
+            "delta_buildings_operational": 1.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-08-28",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -10006,10 +10035,10 @@
       "site_name": "Microsoft Narvik Norway",
       "country": "Norway",
       "state_province": null,
-      "observed_event_count": 5,
-      "future_or_predicted_event_count": 1,
+      "observed_event_count": 6,
+      "future_or_predicted_event_count": 0,
       "first_observed_date": "2023-07-01",
-      "last_observed_date": "2026-07-05",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2023-07-01",
@@ -10090,20 +10119,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "We believe Buildings 1 and 2 will be fully operational by the end of H2 2026",
           "buildings_operational": 2.0,
           "it_power_mw": 92.0,
           "total_power_mw": 124.0,
           "h100_equivalents": 265285.4977261243,
-          "performance_8bit_ops": 5.25e+20
+          "performance_8bit_ops": 5.25e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 92.0,
+            "delta_total_power_mw": 124.0,
+            "delta_buildings_operational": 2.0
+          }
         }
       ],
+      "future_or_predicted_events": [],
       "source": {
         "publisher": "Epoch AI",
         "dataset": "AI data centers / data center timelines",
@@ -10760,10 +10794,10 @@
       "site_name": "QTS Cedar Rapids",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 5,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 6,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2024-12-01",
-      "last_observed_date": "2026-10-23",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2024-12-01",
@@ -10844,19 +10878,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "Buildings 1-3 are operational. Based on the visible progress in the October satellite image, and the expected completion date reported by [local news](https://corridorbusiness.com/scope-of-qts-data-project-in-cedar-rapids-continuing-to-grow/): “A QTS spokesperson said in July [2025] that the first phase of the project was expected to be completed in late 2026.\"",
           "buildings_operational": 3.0,
           "it_power_mw": 448.0,
           "total_power_mw": 627.0,
           "h100_equivalents": 510478.8246513189,
-          "performance_8bit_ops": 1.01023759398496e+21
-        },
+          "performance_8bit_ops": 1.01023759398496e+21,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 448.0,
+            "delta_total_power_mw": 627.0,
+            "delta_buildings_operational": 3.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-11-15",
           "temporal_status": "FUTURE_OR_PREDICTED",
@@ -10879,10 +10919,10 @@
       "site_name": "QTS Eagle Mountain",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 2,
-      "future_or_predicted_event_count": 2,
+      "observed_event_count": 3,
+      "future_or_predicted_event_count": 1,
       "first_observed_date": "2024-04-01",
-      "last_observed_date": "2026-05-02",
+      "last_observed_date": "2026-12-31",
       "observed_events": [
         {
           "date": "2024-04-01",
@@ -10915,19 +10955,25 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
-        }
-      ],
-      "future_or_predicted_events": [
+        },
         {
           "date": "2026-12-31",
-          "temporal_status": "FUTURE_OR_PREDICTED",
+          "temporal_status": "OBSERVED_OR_REPORTED",
           "construction_status": "We estimate Buildings 1 and 2 will be fully operational by the end of 2026 because there are at least seven months since cooling and emergency generators have started to be installed. This estimate is also in line with similar QTS data center campus construction timelines. ",
           "buildings_operational": 2.0,
           "it_power_mw": 203.0,
           "total_power_mw": 274.0,
           "h100_equivalents": 231311.26831733197,
-          "performance_8bit_ops": 4.57765e+20
-        },
+          "performance_8bit_ops": 4.57765e+20,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-31",
+            "delta_it_power_mw": 203.0,
+            "delta_total_power_mw": 274.0,
+            "delta_buildings_operational": 2.0
+          }
+        }
+      ],
+      "future_or_predicted_events": [
         {
           "date": "2027-07-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
