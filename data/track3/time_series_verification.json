@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-31T14:46:36.850884+00:00",
-  "today_utc": "2026-12-31",
+  "generated_on": "2027-01-01T15:10:59.679382+00:00",
+  "today_utc": "2027-01-01",
   "title": "Track 3 time-series verification layer",
   "semantics": "This artifact separates observed source records, derived event-to-event changes, future/predicted records, aggregate historical queue material, and research gaps. Missing time-series evidence is not interpreted as absence.",
   "summary": {
     "epoch_site_count": 93,
-    "timeline_source_row_count": 568,
+    "timeline_source_row_count": 572,
     "timeline_rows_unmatched_to_epoch_site": 0,
     "sites_with_observed_timeline": 93,
-    "observed_timeline_event_count": 485,
-    "future_or_predicted_timeline_event_count": 83,
+    "observed_timeline_event_count": 486,
+    "future_or_predicted_timeline_event_count": 86,
     "sites_with_multiple_observed_points": 93,
     "site_level_annual_power_snapshot_count": 6,
     "caiso_historical_series_record_count": 8,
@@ -27,7 +27,7 @@
       "id": "MONTHLY_QUARTERLY_MW_CHANGES",
       "item": "Monthly/quarterly MW changes",
       "status": "DERIVED_IRREGULAR_EVENT_SERIES",
-      "coverage": "485 observed Epoch timeline events are retained with event-to-event MW deltas; quarterly aggregation is available, but the source is irregular dated observations rather than a uniform monthly meter series."
+      "coverage": "486 observed Epoch timeline events are retained with event-to-event MW deltas; quarterly aggregation is available, but the source is irregular dated observations rather than a uniform monthly meter series."
     },
     {
       "id": "QUEUE_TO_OPERATION_TIMELINE",
@@ -200,10 +200,10 @@
     },
     {
       "quarter": "2026-Q4",
-      "it_power_delta_mw": 3089.822,
-      "total_power_delta_mw": 4103.65,
-      "building_delta": 36.0,
-      "site_change_event_count": 27
+      "it_power_delta_mw": 2889.822,
+      "total_power_delta_mw": 3823.65,
+      "building_delta": 34.0,
+      "site_change_event_count": 28
     }
   ],
   "annual_electricity_consumption_snapshots": [
@@ -5812,7 +5812,7 @@
         {
           "date": "2024-03-25",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Land clearing begins late March, as can be seen in satellite images (eastern part: buildings 1 & 2). VNET officially [announces](https://web.archive.org/web/20250620154431/https://www.vnet.com/portal/article/index/cid/14/id/876.html) its signing ceremony with the Ulanqab municipal government and Shandong Hi-Speed Holdings.",
+          "construction_status": "Land clearing begins late March, as can be seen in satellite images (eastern part: buildings 1 & 2). VNET officially announces its signing ceremony with the Ulanqab municipal government and Shandong Hi-Speed Holdings.",
           "buildings_operational": 0.0,
           "it_power_mw": 0.0,
           "total_power_mw": 0.0,
@@ -5942,7 +5942,7 @@
         {
           "date": "2027-09-01",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "Estimated: the nine-building section of the campus is projected to be fully operational by late 2027 or early 2028. VNET's eastern cluster (buildings 1-5) took roughly a year each from clearing to operational based on satellite imagery. The western cluster (buildings 6-9) was cleared in late 2024 but as of mid-2026 is not yet structurally complete, putting each on track for ~2 years from clearing to operational. Buildings 10 and 11 are projected to be completed sometime later. Comparable data centers in Ulanqab are expected to take at least 6 months per phase ([China Unicom](https://archive.ph/bJDHl)).",
+          "construction_status": "Estimated: the nine-building section of the campus is projected to be fully operational by late 2027 or early 2028. VNET's eastern cluster (buildings 1-5) took roughly a year each from clearing to operational based on satellite imagery. The western cluster (buildings 6-9) was cleared in late 2024 but as of mid-2026 is not yet structurally complete, putting each on track for ~2 years from clearing to operational. Buildings 10 and 11 are projected to be completed sometime later. Comparable data centers in Ulanqab are expected to take at least 6 months per phase (China Unicom).",
           "buildings_operational": 9.0,
           "it_power_mw": 700.0,
           "total_power_mw": 798.0,
@@ -10303,10 +10303,10 @@
       "site_name": "OpenAI Stargate Milam",
       "country": "United States",
       "state_province": null,
-      "observed_event_count": 3,
-      "future_or_predicted_event_count": 1,
+      "observed_event_count": 4,
+      "future_or_predicted_event_count": 3,
       "first_observed_date": "2025-09-27",
-      "last_observed_date": "2026-03-23",
+      "last_observed_date": "2026-12-16",
       "observed_events": [
         {
           "date": "2025-09-27",
@@ -10355,18 +10355,54 @@
             "delta_total_power_mw": 0.0,
             "delta_buildings_operational": 0.0
           }
+        },
+        {
+          "date": "2026-12-16",
+          "temporal_status": "OBSERVED_OR_REPORTED",
+          "construction_status": "Building 1 is almost fully roofed: the eastern half was roofed by July 2026 and only the southwest corner of the western half remains. Equipment rows are visible alongside the building. The pad for Building 2 to the north is graded, and its first structure is visible. Site not yet operational.",
+          "buildings_operational": 0.0,
+          "it_power_mw": 0.0,
+          "total_power_mw": 0.0,
+          "h100_equivalents": 0.0,
+          "performance_8bit_ops": 0.0,
+          "change_from_previous_observed_event": {
+            "date": "2026-12-16",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
+          }
         }
       ],
       "future_or_predicted_events": [
         {
+          "date": "2027-12-31",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "First half of Building 1 is operational (estimate). SB Energy's [S-1/A](https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm) expects the first phase of Building 1 to be ready for service in 2027. We use the end of the year because the exact date is not disclosed, and we assume the first phase is half of the building.",
+          "buildings_operational": 1.0,
+          "it_power_mw": 154.0,
+          "total_power_mw": 202.0,
+          "h100_equivalents": 459828.19605861546,
+          "performance_8bit_ops": 9.1e+20
+        },
+        {
+          "date": "2028-06-30",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "Building 1 is complete (estimate). SB Energy's [S-1/A](https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm) expects final completion of Building 1 in 2028. We use the middle of the year because the building was almost fully roofed by December 2026.",
+          "buildings_operational": 1.0,
+          "it_power_mw": 308.0,
+          "total_power_mw": 405.0,
+          "h100_equivalents": 843860.5356240525,
+          "performance_8bit_ops": 1.67e+21
+        },
+        {
           "date": "2028-12-31",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "All buildings finished, site is fully operational. Our reasoning is that examples so far take a median of 2-2.5 years to go from land clearing to 1 GW. This suggests around 2028-01-01 here. However, due to delays being more likely than speedups and the fact that this base rate data is still unproven, the more conservative estimate is made. The current state of the site also supports this estimation. ",
-          "buildings_operational": null,
-          "it_power_mw": 857.0,
-          "total_power_mw": 1200.0,
-          "h100_equivalents": 2496210.207175341,
-          "performance_8bit_ops": 4.94e+21
+          "construction_status": "Building 2 is complete and the site is fully operational (estimate). SB Energy's [S-1/A](https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm) expects Building 2 to be completed in 2028. We use the end of the year because the first structure only became visible in December 2026, about nine months behind Building 1, and construction financing had not closed as of November 2026.",
+          "buildings_operational": 2.0,
+          "it_power_mw": 753.0,
+          "total_power_mw": 990.0,
+          "h100_equivalents": 2137443.15310763,
+          "performance_8bit_ops": 4.23e+21
         }
       ],
       "source": {
@@ -10641,9 +10677,9 @@
       "country": "United Arab Emirates",
       "state_province": null,
       "observed_event_count": 3,
-      "future_or_predicted_event_count": 1,
+      "future_or_predicted_event_count": 2,
       "first_observed_date": "2025-06-09",
-      "last_observed_date": "2026-12-01",
+      "last_observed_date": "2026-12-08",
       "observed_events": [
         {
           "date": "2025-06-09",
@@ -10678,32 +10714,42 @@
           }
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-08",
           "temporal_status": "OBSERVED_OR_REPORTED",
-          "construction_status": "Building 1 and 2 are operational. The similar data center in Ajman, UAE was delayed by over a year, now due in December 2026 (compare [1](https://khaznadatacenters.com/press-release/khazna-expands-infrastructure-to-accelerate-uaes-leadership-in-artificial-intelligence/), [2](https://khaznadatacenters.com/press-release/khazna-announces-the-uaes-first-ai-optimized-data-center-and-the-largest-in-its-portfolio-powering-the-nations-drive-toward-ai-leadership/)). The buildings here looked 3-6 months behind the Ajman building as of November 2025, but they were moving faster. So we think Building 1 and 2 are on track for 200 MW by December 2026, along with the Ajman building.",
-          "buildings_operational": 2.0,
-          "it_power_mw": 200.0,
-          "total_power_mw": 280.0,
-          "h100_equivalents": 252652.85497726125,
-          "performance_8bit_ops": 5e+20,
+          "construction_status": "Building 1 and 2 are [reportedly](https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/) entering commissioning. We therefore project 3 more months until it is operational.",
+          "buildings_operational": 0.0,
+          "it_power_mw": 0.0,
+          "total_power_mw": 0.0,
+          "h100_equivalents": 0.0,
+          "performance_8bit_ops": 0.0,
           "change_from_previous_observed_event": {
-            "date": "2026-12-01",
-            "delta_it_power_mw": 200.0,
-            "delta_total_power_mw": 280.0,
-            "delta_buildings_operational": 2.0
+            "date": "2026-12-08",
+            "delta_it_power_mw": 0.0,
+            "delta_total_power_mw": 0.0,
+            "delta_buildings_operational": 0.0
           }
         }
       ],
       "future_or_predicted_events": [
         {
-          "date": "2028-01-01",
+          "date": "2027-03-08",
           "temporal_status": "FUTURE_OR_PREDICTED",
-          "construction_status": "1 GW of IT power is operational. We haven’t seen expansion beyond 200 MW as of November 2025. Optimistically, 8 more 100 MW buildings start construction in December 2025, in parallel, and take 1.5 years like the first two buildings, hitting 1 GW by Q3 2027. More realistically, there's some staggering of construction over several months, like Stargate Abilene. Our median estimate is January 2028.",
+          "construction_status": "Building 1 and 2 are operational, assuming a 3-month commissioning period.",
+          "buildings_operational": 2.0,
+          "it_power_mw": 200.0,
+          "total_power_mw": 280.0,
+          "h100_equivalents": 252652.85497726125,
+          "performance_8bit_ops": 5e+20
+        },
+        {
+          "date": "2028-12-31",
+          "temporal_status": "FUTURE_OR_PREDICTED",
+          "construction_status": "1 GW of IT power is operational. We haven’t seen clear evidence of expansion beyond 200 MW, as of December 2026. Optimistically, 8 more 100 MW buildings start construction in December 2026, in parallel, and take 1.5 years like the first two buildings, reaching 1 GW by Q3 2028. But the end of 2028 is a best guess.",
           "buildings_operational": 10.0,
           "it_power_mw": 1000.0,
           "total_power_mw": 1400.0,
-          "h100_equivalents": 2021222.83981809,
-          "performance_8bit_ops": 4e+21
+          "h100_equivalents": 2905507.8322385047,
+          "performance_8bit_ops": 5.75e+21
         }
       ],
       "source": {
